@@ -513,19 +513,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T15:00:00+00:00",
+      "dernier_ok": "2026-11-28T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T15:00:00+00:00",
+      "dernier_ok": "2026-11-28T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T15:00:00+00:00",
+      "dernier_ok": "2026-11-28T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
