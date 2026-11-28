@@ -425,7 +425,7 @@
       },
       "16713741": {
         "nom": "Candy CIE854MCBB (Noir)",
-        "prix": 357.3
+        "prix": 367.46
       },
       "13504295": {
         "nom": "Siemens ED611BS16E",
@@ -506,6 +506,10 @@
       "15851746": {
         "nom": "Candy CF6C4F0W (Blanc)",
         "prix": 329.0
+      },
+      "16450315": {
+        "nom": "Whirlpool WH8IPB14AM6L0",
+        "prix": 649.0
       }
     }
   },
@@ -513,19 +517,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T17:00:00+00:00",
+      "dernier_ok": "2026-11-28T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T17:00:00+00:00",
+      "dernier_ok": "2026-11-28T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T17:00:00+00:00",
+      "dernier_ok": "2026-11-28T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
