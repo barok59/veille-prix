@@ -296,6 +296,10 @@
       "13308331": {
         "nom": "LEGO Technic 42176 Voiture de course Porsche GT4 E-performance",
         "prix": 94.49
+      },
+      "11129613": {
+        "nom": "LEGO Harry Potter 76416 La valise de Quidditch",
+        "prix": 93.95
       }
     },
     "Top promo électroménager": {
@@ -529,7 +533,7 @@
       },
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
-        "prix": 179.0
+        "prix": 194.71
       }
     }
   },
@@ -537,19 +541,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T15:00:00+00:00",
+      "dernier_ok": "2026-11-29T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T15:00:00+00:00",
+      "dernier_ok": "2026-11-29T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T15:00:00+00:00",
+      "dernier_ok": "2026-11-29T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
