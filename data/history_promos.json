@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.0
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -263,7 +263,7 @@
       },
       "11656334": {
         "nom": "LEGO Technic 42160 Audi RS Q e-tron",
-        "prix": 118.99
+        "prix": 155.99
       },
       "15045617": {
         "nom": "LEGO Icons 10358 Transformers: Soundwave",
@@ -271,7 +271,7 @@
       },
       "6239483": {
         "nom": "LEGO Jurassic World 76949 Attaque du Giganotosaurus et du Therizinosaurus",
-        "prix": 217.36
+        "prix": 235.74
       },
       "5535027": {
         "nom": "LEGO Creator 10275 Le chalet des elfes",
@@ -287,7 +287,7 @@
       },
       "13309923": {
         "nom": "LEGO City 60408 Camion de transport de voitures avec voitures de sport",
-        "prix": 99.99
+        "prix": 133.99
       },
       "4857238": {
         "nom": "LEGO Harry Potter 75954 La Grande Salle du château de Poudlard",
@@ -518,6 +518,14 @@
       "23566369": {
         "nom": "Elica NikolaTesla Alpha B (Noir)",
         "prix": 699.99
+      },
+      "16679544": {
+        "nom": "TCL RP350BBE0 (Noir)",
+        "prix": 379.99
+      },
+      "21019952": {
+        "nom": "Samsung NZ32BG2005FKU2 (Noir)",
+        "prix": 179.0
       }
     }
   },
@@ -525,19 +533,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T09:00:00+00:00",
+      "dernier_ok": "2026-11-29T11:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T09:00:00+00:00",
+      "dernier_ok": "2026-11-29T11:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T09:00:00+00:00",
+      "dernier_ok": "2026-11-29T11:00:00+00:00",
       "libelle": "mode promos"
     }
   }
