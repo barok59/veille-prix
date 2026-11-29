@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.0
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -103,7 +103,7 @@
       },
       "7280592": {
         "nom": "LEGO Duplo 10990 Chantier de construction",
-        "prix": 179.7
+        "prix": 112.99
       },
       "5254748": {
         "nom": "LEGO City 60257 Station-service",
@@ -271,7 +271,7 @@
       },
       "6239483": {
         "nom": "LEGO Jurassic World 76949 Attaque du Giganotosaurus et du Therizinosaurus",
-        "prix": 235.74
+        "prix": 237.44
       },
       "5535027": {
         "nom": "LEGO Creator 10275 Le chalet des elfes",
@@ -417,7 +417,7 @@
       },
       "6918942": {
         "nom": "Bosch PIE645BB5E (Noir)",
-        "prix": 538.31
+        "prix": 483.63
       },
       "3932723": {
         "nom": "Bosch PKN601DP1D (Noir)",
@@ -429,7 +429,7 @@
       },
       "4519228": {
         "nom": "Cata CIB 6021 BK (Noir)",
-        "prix": 128.37
+        "prix": 168.82
       },
       "16713741": {
         "nom": "Candy CIE854MCBB (Noir)",
@@ -537,19 +537,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T14:00:00+00:00",
+      "dernier_ok": "2026-11-29T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T14:00:00+00:00",
+      "dernier_ok": "2026-11-29T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T14:00:00+00:00",
+      "dernier_ok": "2026-11-29T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
