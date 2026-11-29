@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T07:00:00+00:00",
+      "dernier_ok": "2026-11-29T08:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T07:00:00+00:00",
+      "dernier_ok": "2026-11-29T08:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -58,5 +58,6 @@
   "https://www.dealabs.com/bons-plans/four-pyrolyse-3473411": "Four encastrable pyrolyse Hotpoint HAO854PSX - Inox, 59.5x59.5x55.1 (Vendeur tiers)",
   "https://www.dealabs.com/bons-plans/refrigerateur-4-portes-3473474": "Réfrigérateur multi portes BEKO GNO46624MXPN",
   "https://www.dealabs.com/bons-plans/refrigerateur-french-door-haier-3473928": "Réfrigérateur multi-portes Haier Hfr7819engc",
-  "https://www.dealabs.com/bons-plans/table-induction-bosch-serie-6-pix631hc1e-4-foyers-7400-w-multitouch-zone-flex-noir-3474069": "Table Induction Bosch Serie 6 PIX631HC1E - 4 foyers, 7400 W, Multitouch+, Zone flex, Noir"
+  "https://www.dealabs.com/bons-plans/table-induction-bosch-serie-6-pix631hc1e-4-foyers-7400-w-multitouch-zone-flex-noir-3474069": "Table Induction Bosch Serie 6 PIX631HC1E - 4 foyers, 7400 W, Multitouch+, Zone flex, Noir",
+  "https://www.dealabs.com/bons-plans/four-encastrable-bosch-hqg572bb3f-serie-4-3474320": "Four encastrable Bosch HQG572BB3F Série 4"
 }
