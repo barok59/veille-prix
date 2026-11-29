@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -300,6 +300,14 @@
       "11129613": {
         "nom": "LEGO Harry Potter 76416 La valise de Quidditch",
         "prix": 93.95
+      },
+      "6654327": {
+        "nom": "LEGO Minecraft 21190 Le village abandonné",
+        "prix": 99.99
+      },
+      "13309327": {
+        "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
+        "prix": 156.99
       }
     },
     "Top promo électroménager": {
@@ -541,19 +549,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T17:00:00+00:00",
+      "dernier_ok": "2026-11-29T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T17:00:00+00:00",
+      "dernier_ok": "2026-11-29T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T17:00:00+00:00",
+      "dernier_ok": "2026-11-29T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
