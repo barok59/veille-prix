@@ -288,6 +288,10 @@
       "13309923": {
         "nom": "LEGO City 60408 Camion de transport de voitures avec voitures de sport",
         "prix": 99.99
+      },
+      "4857238": {
+        "nom": "LEGO Harry Potter 75954 La Grande Salle du château de Poudlard",
+        "prix": 159.99
       }
     },
     "Top promo électroménager": {
@@ -510,6 +514,10 @@
       "16450315": {
         "nom": "Whirlpool WH8IPB14AM6L0",
         "prix": 649.0
+      },
+      "23566369": {
+        "nom": "Elica NikolaTesla Alpha B (Noir)",
+        "prix": 699.99
       }
     }
   },
@@ -517,19 +525,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T21:00:00+00:00",
+      "dernier_ok": "2026-11-29T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T21:00:00+00:00",
+      "dernier_ok": "2026-11-29T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-28T21:00:00+00:00",
+      "dernier_ok": "2026-11-29T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
