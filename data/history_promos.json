@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.0
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -308,6 +308,14 @@
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
         "prix": 156.99
+      },
+      "6690970": {
+        "nom": "LEGO Speed Champions 76912 Fast and Furious 1970 Dodge Charger",
+        "prix": 75.27
+      },
+      "7006397": {
+        "nom": "LEGO Avatar 75571 Neytiri & Thanator contre le Quaritch en armure AMP",
+        "prix": 89.05
       }
     },
     "Top promo électroménager": {
@@ -542,6 +550,10 @@
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
         "prix": 194.71
+      },
+      "16062406": {
+        "nom": "Electrolux EGG75372M",
+        "prix": 280.07
       }
     }
   },
@@ -549,19 +561,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T19:00:00+00:00",
+      "dernier_ok": "2026-11-29T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T19:00:00+00:00",
+      "dernier_ok": "2026-11-29T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T19:00:00+00:00",
+      "dernier_ok": "2026-11-29T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
