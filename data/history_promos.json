@@ -235,7 +235,7 @@
       },
       "12992507": {
         "nom": "LEGO Marvel 76285 Le masque de Spider-Man",
-        "prix": 104.9
+        "prix": 109.0
       },
       "12341261": {
         "nom": "LEGO Icons 10325 Chalet alpin",
@@ -574,6 +574,14 @@
       "4108985": {
         "nom": "AEG HK654850XB (Inox)",
         "prix": 279.99
+      },
+      "5923742": {
+        "nom": "Cata TD3002BK (Noir)",
+        "prix": 104.49
+      },
+      "5879248": {
+        "nom": "Whirlpool GOWL 758/NB (Noir)",
+        "prix": 347.01
       }
     }
   },
@@ -581,19 +589,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T20:00:00+00:00",
+      "dernier_ok": "2026-11-30T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T20:00:00+00:00",
+      "dernier_ok": "2026-11-30T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T20:00:00+00:00",
+      "dernier_ok": "2026-11-30T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
