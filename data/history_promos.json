@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -316,6 +316,18 @@
       "7006397": {
         "nom": "LEGO Avatar 75571 Neytiri & Thanator contre le Quaritch en armure AMP",
         "prix": 89.05
+      },
+      "15795182": {
+        "nom": "LEGO Icons 10356 Star Trek: U.S.S. Enterprise NCC-1701-D",
+        "prix": 303.99
+      },
+      "7016297": {
+        "nom": "LEGO Spider-Man 76230 Figurine de Venom",
+        "prix": 93.29
+      },
+      "5254737": {
+        "nom": "LEGO City 60244 Transport d'hélicoptère de police",
+        "prix": 82.49
       }
     },
     "Top promo électroménager": {
@@ -497,7 +509,7 @@
       },
       "19528854": {
         "nom": "Cata IB2 PLUS BK (Noir)",
-        "prix": 250.0
+        "prix": 283.0
       },
       "15966685": {
         "nom": "Whirlpool W8FHS61BS (Inox)",
@@ -561,19 +573,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T21:00:00+00:00",
+      "dernier_ok": "2026-11-30T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T21:00:00+00:00",
+      "dernier_ok": "2026-11-30T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-29T21:00:00+00:00",
+      "dernier_ok": "2026-11-30T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
