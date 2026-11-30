@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T16:00:00+00:00",
+      "dernier_ok": "2026-11-30T17:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T16:00:00+00:00",
+      "dernier_ok": "2026-11-30T17:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -62,5 +62,6 @@
   "https://www.dealabs.com/bons-plans/four-encastrable-bosch-hqg572bb3f-serie-4-3474320": "Four encastrable Bosch HQG572BB3F Série 4",
   "https://www.dealabs.com/bons-plans/refrigerateur-combine-344l-d-rl34c601dsa-3474435": "Réfrigérateur combiné Samsung RL34C601DSA - 344L, classe D",
   "https://www.dealabs.com/bons-plans/hisense-refrigerateur-multi-portes-rf632n4wie1-485l-via-odr-150eur-3474638": "Réfrigérateur multi-portes Hisense RF632N4WIE1 - 485L (via ODR 150€)",
-  "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-hcr3818enmm-467-l-no-frost-3474968": "Réfrigérateur multi-portes Haier HCR3818ENMM - 467L, No Frost"
+  "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-hcr3818enmm-467-l-no-frost-3474968": "Réfrigérateur multi-portes Haier HCR3818ENMM - 467L, No Frost",
+  "https://www.dealabs.com/bons-plans/refrigerateur-congelateur-samsung-rb34c600csa-classe-c-344l-186cm-3475551": "Réfrigérateur congélateur Samsung RB34C600CSA Classe C - 344L - 186cm (Vendeurs Tiers)"
 }
