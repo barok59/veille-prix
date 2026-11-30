@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -328,6 +328,10 @@
       "5254737": {
         "nom": "LEGO City 60244 Transport d'hélicoptère de police",
         "prix": 82.49
+      },
+      "11121031": {
+        "nom": "LEGO Harry Potter 76415 La bataille de Poudlard",
+        "prix": 112.67
       }
     },
     "Top promo électroménager": {
@@ -566,6 +570,10 @@
       "16062406": {
         "nom": "Electrolux EGG75372M",
         "prix": 280.07
+      },
+      "4108985": {
+        "nom": "AEG HK654850XB (Inox)",
+        "prix": 279.99
       }
     }
   },
@@ -573,19 +581,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T14:00:00+00:00",
+      "dernier_ok": "2026-11-30T16:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T14:00:00+00:00",
+      "dernier_ok": "2026-11-30T16:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T14:00:00+00:00",
+      "dernier_ok": "2026-11-30T16:00:00+00:00",
       "libelle": "mode promos"
     }
   }
