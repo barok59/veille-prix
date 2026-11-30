@@ -337,7 +337,7 @@
     "Top promo électroménager": {
       "15775998": {
         "nom": "Bosch Serie 2 SMV26AX01F",
-        "prix": 379.0
+        "prix": 404.99
       },
       "16444208": {
         "nom": "Continental Edison CELV1145S (Argenté)",
@@ -581,19 +581,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T16:00:00+00:00",
+      "dernier_ok": "2026-11-30T18:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T16:00:00+00:00",
+      "dernier_ok": "2026-11-30T18:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-11-30T16:00:00+00:00",
+      "dernier_ok": "2026-11-30T18:00:00+00:00",
       "libelle": "mode promos"
     }
   }
