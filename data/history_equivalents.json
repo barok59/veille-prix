@@ -267,7 +267,7 @@
       },
       "3708537": {
         "nom": "Siemens HB674GBS1 (Inox)",
-        "prix": 1602.95
+        "prix": 1662.95
       },
       "2415300": {
         "nom": "SMEG SFP805PO (Crème)",
@@ -361,7 +361,7 @@
       },
       "11991480": {
         "nom": "Whirlpool W7FHS41 Vit",
-        "prix": 479.0
+        "prix": 449.0
       },
       "10526266": {
         "nom": "Electrolux ESA47300SW Vit",
@@ -393,7 +393,7 @@
       },
       "12983576": {
         "nom": "Siemens SN23EW03ME Blanc",
-        "prix": 767.37
+        "prix": 773.16
       },
       "6222478": {
         "nom": "Beko BDFN26430X Vit",
@@ -405,7 +405,7 @@
       },
       "12983521": {
         "nom": "Bosch SMS4EMI06E Inox",
-        "prix": 601.33
+        "prix": 602.98
       },
       "16565556": {
         "nom": "SMEG LSP292DN (Noir)",
@@ -569,7 +569,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 660.33
+        "prix": 699.49
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -623,7 +623,7 @@
       },
       "12724465": {
         "nom": "Siemens iQ100 LC85KDK60 (noir)",
-        "prix": 456.91
+        "prix": 385.96
       },
       "3728943": {
         "nom": "Franke Smart 90cm Murale (Noir)",
@@ -847,7 +847,7 @@
       },
       "5081974": {
         "nom": "Whirlpool AKR 759/1 IX (Inox)",
-        "prix": 386.43
+        "prix": 309.0
       }
     },
     "Four vapeur 60 cm": {
@@ -1071,7 +1071,7 @@
       },
       "15417653": {
         "nom": "Electrolux EIV83443CT (Noir)",
-        "prix": 550.0
+        "prix": 555.24
       },
       "15113439": {
         "nom": "Bosch PVW831HC1E (Noir)",
@@ -1127,7 +1127,7 @@
       },
       "4845320": {
         "nom": "Electrolux EIV835 (Noir)",
-        "prix": 610.76
+        "prix": 610.68
       },
       "19528757": {
         "nom": "Electrolux KIV83443CT (Noir)",
@@ -1199,7 +1199,7 @@
       },
       "5272008": {
         "nom": "Electrolux KIS82449 (Noir)",
-        "prix": 720.65
+        "prix": 658.88
       },
       "3759862": {
         "nom": "Neff T59PT60X0 (Noir)",
@@ -1223,7 +1223,7 @@
       },
       "14814540": {
         "nom": "Bosch PIV83KHC1E",
-        "prix": 812.17
+        "prix": 812.07
       },
       "16713803": {
         "nom": "Bosch PXE845HC1E (Black)",
@@ -1243,7 +1243,7 @@
       },
       "16936952": {
         "nom": "Bosch PVS81AHC1E (Black)",
-        "prix": 766.61
+        "prix": 977.45
       },
       "3975769": {
         "nom": "Beko HII84500FHTX (Inox)",
@@ -1263,7 +1263,7 @@
       },
       "9276318": {
         "nom": "Electrolux EIV84550 (Noir)",
-        "prix": 798.98
+        "prix": 797.39
       },
       "4485981": {
         "nom": "Siemens EX875LYV1E (Noir)",
@@ -1271,7 +1271,7 @@
       },
       "10285444": {
         "nom": "AEG CCE84543CB (Noir)",
-        "prix": 1032.99
+        "prix": 1218.86
       },
       "13618702": {
         "nom": "Bosch PIE811BB5E (Noir)",
@@ -1417,7 +1417,7 @@
       },
       "15922420": {
         "nom": "SMEG RC18XDNE (Argent)",
-        "prix": 649.99
+        "prix": 799.99
       },
       "16528683": {
         "nom": "Bosch KSN36VWDG",
@@ -1457,7 +1457,7 @@
       },
       "16701257": {
         "nom": "Samsung RR70H39FETEF (Acier inoxydable)",
-        "prix": 748.6
+        "prix": 763.68
       },
       "5887164": {
         "nom": "LG GLT71PZCSE (Acier inoxydable)",
@@ -1557,7 +1557,7 @@
       },
       "16707390": {
         "nom": "Beko B7RCNE367HXB (Acier inoxydable)",
-        "prix": 1023.64
+        "prix": 1184.43
       },
       "16640756": {
         "nom": "Beko B1RMLNE444XB (Acier inoxydable)",
@@ -1605,15 +1605,15 @@
       },
       "19683823": {
         "nom": "Candy CNCQ2T618CX (Acier inoxydable)",
-        "prix": 924.92
+        "prix": 926.44
       },
       "16707434": {
         "nom": "Hisense RB390N4CFD (Noir)",
-        "prix": 599.99
+        "prix": 499.99
       },
       "5777499": {
         "nom": "LG GLE51PZGSZ (Acier inoxydable)",
-        "prix": 1020.53
+        "prix": 1117.49
       }
     }
   },
@@ -1621,43 +1621,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T10:00:00+00:00",
+      "dernier_ok": "2026-12-01T14:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
