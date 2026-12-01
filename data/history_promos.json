@@ -385,7 +385,7 @@
       },
       "15966892": {
         "nom": "Bosch Série 2 SMS26AI01F (Gris)",
-        "prix": 379.0
+        "prix": 379.99
       },
       "16052307": {
         "nom": "Bosch SMS25AW09F (Blanc)",
@@ -397,7 +397,7 @@
       },
       "3657859": {
         "nom": "Bosch PIB375FB1E (Noir)",
-        "prix": 256.26
+        "prix": 331.89
       },
       "5862347": {
         "nom": "Bosch SMV6ECX93E",
@@ -525,7 +525,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 208.06
+        "prix": 216.23
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -537,7 +537,7 @@
       },
       "16118912": {
         "nom": "Electrolux LGM62821OB",
-        "prix": 349.99
+        "prix": 229.99
       },
       "19528854": {
         "nom": "Cata IB2 PLUS BK (Noir)",
@@ -657,19 +657,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T16:00:00+00:00",
+      "dernier_ok": "2026-12-01T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T16:00:00+00:00",
+      "dernier_ok": "2026-12-01T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T16:00:00+00:00",
+      "dernier_ok": "2026-12-01T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
