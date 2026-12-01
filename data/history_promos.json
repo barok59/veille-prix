@@ -23,7 +23,7 @@
       },
       "16561333": {
         "nom": "LEGO Star Wars 75459 Imperial Lambda-Class Shuttle",
-        "prix": 133.99
+        "prix": 149.99
       },
       "16605775": {
         "nom": "LEGO Fortnite 77082 Rave Cave",
@@ -103,7 +103,7 @@
       },
       "7280592": {
         "nom": "LEGO Duplo 10990 Chantier de construction",
-        "prix": 112.99
+        "prix": 203.57
       },
       "5254748": {
         "nom": "LEGO City 60257 Station-service",
@@ -393,7 +393,7 @@
       },
       "16074896": {
         "nom": "Bosch Serie 4 SMH4HVX14E",
-        "prix": 449.0
+        "prix": 539.0
       },
       "3657859": {
         "nom": "Bosch PIB375FB1E (Noir)",
@@ -573,7 +573,7 @@
       },
       "15970327": {
         "nom": "Candy CVG6BR4WTW (Blanc)",
-        "prix": 215.35
+        "prix": 232.34
       },
       "15851746": {
         "nom": "Candy CF6C4F0W (Blanc)",
@@ -605,7 +605,7 @@
       },
       "5923742": {
         "nom": "Cata TD3002BK (Noir)",
-        "prix": 104.49
+        "prix": 128.91
       },
       "5879248": {
         "nom": "Whirlpool GOWL 758/NB (Noir)",
@@ -657,19 +657,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T19:00:00+00:00",
+      "dernier_ok": "2026-12-01T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T19:00:00+00:00",
+      "dernier_ok": "2026-12-01T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T19:00:00+00:00",
+      "dernier_ok": "2026-12-01T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
