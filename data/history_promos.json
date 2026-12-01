@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 80.66
+        "prix": 83.87
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -147,7 +147,7 @@
       },
       "7279868": {
         "nom": "LEGO Ninjago 71787 Boîte de briques Ninja créative",
-        "prix": 87.06
+        "prix": 87.07
       },
       "5929592": {
         "nom": "LEGO City 60320 Caserne de pompiers",
@@ -187,7 +187,7 @@
       },
       "4628495": {
         "nom": "LEGO Duplo 10871 Aéroport",
-        "prix": 83.73
+        "prix": 85.91
       },
       "13031789": {
         "nom": "LEGO Technic 42181 VTOL Vaisseau spatial de transport lourd LT81",
@@ -279,7 +279,7 @@
       },
       "13770666": {
         "nom": "LEGO Super Mario 71438 Super Mario World : Mario et Yoshi",
-        "prix": 90.99
+        "prix": 129.99
       },
       "4996087": {
         "nom": "LEGO Minecraft 21152 L'aventure du bateau pirate",
@@ -339,7 +339,7 @@
       },
       "6654315": {
         "nom": "LEGO Avatar 75574 Toruk Makto et l'Arbre des âmes",
-        "prix": 216.73
+        "prix": 219.98
       }
     },
     "Top promo électroménager": {
@@ -618,6 +618,18 @@
       "16943701": {
         "nom": "Haier HAMTCB86IRB1S",
         "prix": 549.99
+      },
+      "11991480": {
+        "nom": "Whirlpool W7FHS41 Vit",
+        "prix": 449.0
+      },
+      "7698213": {
+        "nom": "SMEG PL254CX Inox",
+        "prix": 599.99
+      },
+      "14646108": {
+        "nom": "Cecotec Mini Frigo GrandCooler 20000 46L",
+        "prix": 101.99
       }
     }
   },
@@ -625,19 +637,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T09:00:00+00:00",
+      "dernier_ok": "2026-12-01T13:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T09:00:00+00:00",
+      "dernier_ok": "2026-12-01T13:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T09:00:00+00:00",
+      "dernier_ok": "2026-12-01T13:00:00+00:00",
       "libelle": "mode promos"
     }
   }
