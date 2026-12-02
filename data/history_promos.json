@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 83.87
+        "prix": 73.59
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 100.6
+        "prix": 83.45
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -191,7 +191,7 @@
       },
       "13031789": {
         "nom": "LEGO Technic 42181 VTOL Vaisseau spatial de transport lourd LT81",
-        "prix": 114.55
+        "prix": 139.0
       },
       "9844633": {
         "nom": "LEGO Jurassic World 76960 Découverte du Brachiosaurus",
@@ -339,7 +339,7 @@
       },
       "6654315": {
         "nom": "LEGO Avatar 75574 Toruk Makto et l'Arbre des âmes",
-        "prix": 219.98
+        "prix": 222.09
       },
       "5947242": {
         "nom": "LEGO Technic 42130 BMW M 1000 RR",
@@ -525,7 +525,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 216.23
+        "prix": 219.89
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -569,7 +569,7 @@
       },
       "15970287": {
         "nom": "Siemens iQ100 EH801HVB1E (Noir)",
-        "prix": 710.03
+        "prix": 710.05
       },
       "15970327": {
         "nom": "Candy CVG6BR4WTW (Blanc)",
@@ -593,7 +593,7 @@
       },
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
-        "prix": 194.71
+        "prix": 198.6
       },
       "16062406": {
         "nom": "Electrolux EGG75372M",
@@ -650,6 +650,26 @@
       "14646108": {
         "nom": "Cecotec Mini Frigo GrandCooler 20000 46L",
         "prix": 101.99
+      },
+      "3430361": {
+        "nom": "Brandt DFC6519S Silver",
+        "prix": 199.0
+      },
+      "4875682": {
+        "nom": "Electrolux LIV6343 (Noir)",
+        "prix": 299.99
+      },
+      "15875720": {
+        "nom": "Brandt BIL1220ES (Blanc)",
+        "prix": 349.0
+      },
+      "5132067": {
+        "nom": "SMEG SI964NM (Noir)",
+        "prix": 559.0
+      },
+      "17013122": {
+        "nom": "Electrolux DAB60320CL (Black)",
+        "prix": 299.99
       }
     }
   },
@@ -657,19 +677,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T22:00:00+00:00",
+      "dernier_ok": "2026-12-02T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T22:00:00+00:00",
+      "dernier_ok": "2026-12-02T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-01T22:00:00+00:00",
+      "dernier_ok": "2026-12-02T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
