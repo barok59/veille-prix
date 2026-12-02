@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.0
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -339,7 +339,7 @@
       },
       "6654315": {
         "nom": "LEGO Avatar 75574 Toruk Makto et l'Arbre des âmes",
-        "prix": 336.59
+        "prix": 217.69
       },
       "5947242": {
         "nom": "LEGO Technic 42130 BMW M 1000 RR",
@@ -681,19 +681,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T17:00:00+00:00",
+      "dernier_ok": "2026-12-02T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T17:00:00+00:00",
+      "dernier_ok": "2026-12-02T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T17:00:00+00:00",
+      "dernier_ok": "2026-12-02T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
