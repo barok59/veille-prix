@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -271,7 +271,7 @@
       },
       "6239483": {
         "nom": "LEGO Jurassic World 76949 Attaque du Giganotosaurus et du Therizinosaurus",
-        "prix": 237.44
+        "prix": 264.99
       },
       "5535027": {
         "nom": "LEGO Creator 10275 Le chalet des elfes",
@@ -323,7 +323,7 @@
       },
       "7016297": {
         "nom": "LEGO Spider-Man 76230 Figurine de Venom",
-        "prix": 93.32
+        "prix": 94.55
       },
       "5254737": {
         "nom": "LEGO City 60244 Transport d'hélicoptère de police",
@@ -339,7 +339,7 @@
       },
       "6654315": {
         "nom": "LEGO Avatar 75574 Toruk Makto et l'Arbre des âmes",
-        "prix": 217.69
+        "prix": 222.04
       },
       "5947242": {
         "nom": "LEGO Technic 42130 BMW M 1000 RR",
@@ -681,19 +681,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T19:00:00+00:00",
+      "dernier_ok": "2026-12-02T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T19:00:00+00:00",
+      "dernier_ok": "2026-12-02T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T19:00:00+00:00",
+      "dernier_ok": "2026-12-02T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
