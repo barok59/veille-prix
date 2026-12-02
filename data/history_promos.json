@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.0
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 83.45
+        "prix": 83.5
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -360,6 +360,10 @@
       "5799687": {
         "nom": "LEGO Ideas 21327 Machine à écrire",
         "prix": 187.99
+      },
+      "16179537": {
+        "nom": "LEGO Technic 42228 McLaren MCL39 F1®-bil",
+        "prix": 139.99
       }
     },
     "Top promo électroménager": {
@@ -677,19 +681,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T09:00:00+00:00",
+      "dernier_ok": "2026-12-02T13:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T09:00:00+00:00",
+      "dernier_ok": "2026-12-02T13:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T09:00:00+00:00",
+      "dernier_ok": "2026-12-02T13:00:00+00:00",
       "libelle": "mode promos"
     }
   }
