@@ -51,7 +51,7 @@
       },
       "16054005": {
         "nom": "Whirlpool WOI4S8PM1SWAF Absolute",
-        "prix": 482.35
+        "prix": 483.36
       },
       "5108097": {
         "nom": "Electrolux EOE7P11X (Inox)",
@@ -905,7 +905,7 @@
       },
       "16054005": {
         "nom": "Whirlpool WOI4S8PM1SWAF Absolute",
-        "prix": 482.35
+        "prix": 483.36
       },
       "3793740": {
         "nom": "Cata CMD 5008 X (Inox)",
@@ -1075,7 +1075,7 @@
       },
       "15113439": {
         "nom": "Bosch PVW831HC1E (Noir)",
-        "prix": 510.99
+        "prix": 555.0
       },
       "12356900": {
         "nom": "Bosch PVS831HC1E (Noir)",
@@ -1091,7 +1091,7 @@
       },
       "15114721": {
         "nom": "Electrolux EIS82453 (Noir)",
-        "prix": 538.8
+        "prix": 585.0
       },
       "3430527": {
         "nom": "Airlux ATI83BK (Noir)",
@@ -1163,7 +1163,7 @@
       },
       "5876515": {
         "nom": "Electrolux EIV85443 (Noir)",
-        "prix": 661.99
+        "prix": 649.19
       },
       "13343725": {
         "nom": "Siemens EX877HVC1E (Noir)",
@@ -1263,7 +1263,7 @@
       },
       "9276318": {
         "nom": "Electrolux EIV84550 (Noir)",
-        "prix": 797.39
+        "prix": 1148.78
       },
       "4485981": {
         "nom": "Siemens EX875LYV1E (Noir)",
@@ -1299,7 +1299,7 @@
       },
       "4000743": {
         "nom": "Siemens EX875LVC1E (Noir)",
-        "prix": 872.6
+        "prix": 853.87
       },
       "16104399": {
         "nom": "Hotpoint HT1090BA (Noir)",
@@ -1557,7 +1557,7 @@
       },
       "16707390": {
         "nom": "Beko B7RCNE367HXB (Acier inoxydable)",
-        "prix": 1184.43
+        "prix": 1208.44
       },
       "16640756": {
         "nom": "Beko B1RMLNE444XB (Acier inoxydable)",
@@ -1621,43 +1621,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-02T10:00:00+00:00",
+      "dernier_ok": "2026-12-02T14:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
