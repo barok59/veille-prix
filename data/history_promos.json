@@ -367,7 +367,7 @@
       },
       "5322851": {
         "nom": "LEGO Technic 42111 Dom's Dodge Charger",
-        "prix": 155.29
+        "prix": 155.32
       },
       "5283366": {
         "nom": "LEGO Star Wars 75292 Le transport du chasseur de primes Mandalorien",
@@ -681,7 +681,7 @@
       },
       "3430361": {
         "nom": "Brandt DFC6519S Silver",
-        "prix": 199.0
+        "prix": 248.99
       },
       "4875682": {
         "nom": "Electrolux LIV6343 (Noir)",
@@ -709,19 +709,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T19:00:00+00:00",
+      "dernier_ok": "2026-12-03T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T19:00:00+00:00",
+      "dernier_ok": "2026-12-03T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T19:00:00+00:00",
+      "dernier_ok": "2026-12-03T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
