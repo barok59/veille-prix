@@ -19,7 +19,7 @@
       "vendeurs_lus": true
     },
     "four-electrolux-pyro|ledenicheur": {
-      "dernier_prix": 583.17,
+      "dernier_prix": 587.25,
       "plus_bas": 566.28,
       "vendeur": "Cdiscount Marketplace",
       "prix_enseigne": 589.24,
@@ -36,19 +36,19 @@
       "vendeurs_lus": true
     },
     "frigo-bosch|ledenicheur": {
-      "dernier_prix": 601.44,
+      "dernier_prix": 609.0,
       "plus_bas": 549.0,
-      "vendeur": "Cdiscount Marketplace",
+      "vendeur": "Ubaldi",
       "prix_enseigne": 609.0,
       "vendeur_enseigne": "Ubaldi",
       "vendeurs_lus": true
     },
     "frigo-beko|ledenicheur": {
-      "dernier_notifie": 514.54,
-      "dernier_prix": 514.54,
+      "dernier_notifie": 519.08,
+      "dernier_prix": 519.08,
       "plus_bas": 511.59,
       "dernier_notifie_enseigne": 544.97,
-      "vendeur": null,
+      "vendeur": "Cdiscount Marketplace",
       "prix_enseigne": 544.97,
       "vendeur_enseigne": "Castorama",
       "vendeurs_lus": true
@@ -63,9 +63,9 @@
     },
     "hotte-elica|ledenicheur": {
       "dernier_notifie": 587.0,
-      "dernier_prix": 628.99,
+      "dernier_prix": 587.0,
       "plus_bas": 587.0,
-      "vendeur": null,
+      "vendeur": "eBay",
       "prix_enseigne": 869.99,
       "vendeur_enseigne": "Darty",
       "vendeurs_lus": true
@@ -85,35 +85,35 @@
     "prix:hotte-elica|primo-ideo": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Elica Sweet Moon Black (primo-ideo)"
     },
     "prix:hotte-elica|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Elica Sweet Moon Black (ledenicheur)"
     },
     "prix:four-electrolux-pyro|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Electrolux EOF6P46RX (ledenicheur)"
     },
     "prix:four-electrolux-vapeur|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Electrolux EOB8S39Z (ledenicheur)"
     },
     "prix:plaque-siemens|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Siemens EX875LYC1E (ledenicheur)"
     },
     "prix:lave-vaisselle-bosch|connexion": {
-      "echecs": 8,
+      "echecs": 9,
       "alerte": true,
       "dernier_ok": "2026-11-30T19:00:00+00:00",
       "libelle": "Bosch SMV4EVX36F (connexion)"
@@ -121,25 +121,25 @@
     "prix:lave-vaisselle-bosch|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Bosch SMV4EVX36F (ledenicheur)"
     },
     "prix:frigo-bosch|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Bosch KSV33VLEP (ledenicheur)"
     },
     "prix:frigo-beko|ledenicheur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Beko B3RMLNE444HXB (ledenicheur)"
     },
     "mode:prix": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "mode prix"
     }
   }
