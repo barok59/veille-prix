@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.0
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 73.59
+        "prix": 79.0
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 98.58
+        "prix": 84.83
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -376,6 +376,10 @@
       "10359791": {
         "nom": "LEGO Marvel Super Heroes 76251 Le casque de Star-Lord",
         "prix": 119.5
+      },
+      "5906092": {
+        "nom": "LEGO Disney 43202 La maison Madrigal",
+        "prix": 95.21
       }
     },
     "Top promo électroménager": {
@@ -697,19 +701,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T09:00:00+00:00",
+      "dernier_ok": "2026-12-03T13:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T09:00:00+00:00",
+      "dernier_ok": "2026-12-03T13:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T09:00:00+00:00",
+      "dernier_ok": "2026-12-03T13:00:00+00:00",
       "libelle": "mode promos"
     }
   }
