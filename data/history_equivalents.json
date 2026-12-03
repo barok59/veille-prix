@@ -35,7 +35,7 @@
       },
       "5240588": {
         "nom": "Teka HLB 8400 (Noir)",
-        "prix": 458.71
+        "prix": 444.8
       },
       "2583218": {
         "nom": "AEG BP5014321M (Inox)",
@@ -87,7 +87,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 584.93
+        "prix": 579.87
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
@@ -267,7 +267,7 @@
       },
       "3708537": {
         "nom": "Siemens HB674GBS1 (Inox)",
-        "prix": 1933.95
+        "prix": 1547.2
       },
       "2415300": {
         "nom": "SMEG SFP805PO (Crème)",
@@ -569,7 +569,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 682.9
+        "prix": 504.73
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -699,7 +699,7 @@
       },
       "5130039": {
         "nom": "Electrolux LFV319Y (Noir)",
-        "prix": 559.99
+        "prix": 557.8
       },
       "5447280": {
         "nom": "Roblin Lotus 900 (Inox)",
@@ -925,7 +925,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 584.93
+        "prix": 579.87
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1055,7 +1055,7 @@
       },
       "5876382": {
         "nom": "Electrolux LIL83443 (Noir)",
-        "prix": 556.73
+        "prix": 538.87
       },
       "16104331": {
         "nom": "Electrolux LIL83441 (Noir)",
@@ -1143,7 +1143,7 @@
       },
       "16223127": {
         "nom": "Electrolux CIL83441 (Noir)",
-        "prix": 641.99
+        "prix": 637.95
       },
       "16901949": {
         "nom": "Electrolux EIV85453 (Noir)",
@@ -1187,7 +1187,7 @@
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
-        "prix": 825.35
+        "prix": 822.35
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
@@ -1203,7 +1203,7 @@
       },
       "5272008": {
         "nom": "Electrolux KIS82449 (Noir)",
-        "prix": 889.99
+        "prix": 658.88
       },
       "3759862": {
         "nom": "Neff T59PT60X0 (Noir)",
@@ -1279,7 +1279,7 @@
       },
       "13618702": {
         "nom": "Bosch PIE811BB5E (Noir)",
-        "prix": 811.0
+        "prix": 809.0
       },
       "16901956": {
         "nom": "AEG IKK84443FB (Black)",
@@ -1389,7 +1389,7 @@
       },
       "7574984": {
         "nom": "Beko B3RMLNE444HXB (Acier inoxydable)",
-        "prix": 514.54
+        "prix": 519.08
       },
       "19686350": {
         "nom": "Candy CNCQ2T518EG (Vert)",
@@ -1441,7 +1441,7 @@
       },
       "16668391": {
         "nom": "Samsung RR70H39FDVEF (Blanc)",
-        "prix": 790.47
+        "prix": 790.48
       },
       "5885722": {
         "nom": "LG GLT71SWCSE (Blanc)",
@@ -1633,43 +1633,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T14:00:00+00:00",
+      "dernier_ok": "2026-12-03T20:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
