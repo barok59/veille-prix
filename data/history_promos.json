@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.41
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -231,7 +231,7 @@
       },
       "12950530": {
         "nom": "LEGO Harry Potter 76426 Le hangar à bateaux du château de Poudlard",
-        "prix": 79.0
+        "prix": 112.35
       },
       "12992507": {
         "nom": "LEGO Marvel 76285 Le masque de Spider-Man",
@@ -384,6 +384,10 @@
       "13023593": {
         "nom": "LEGO Disney 43238 Le château de glace d'Elsa",
         "prix": 64.99
+      },
+      "4996463": {
+        "nom": "LEGO Friends 41369 La maison de Mia",
+        "prix": 108.76
       }
     },
     "Top promo électroménager": {
@@ -705,19 +709,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T17:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T17:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T17:00:00+00:00",
+      "dernier_ok": "2026-12-03T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
