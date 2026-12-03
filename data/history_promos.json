@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.41
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 90.0
+        "prix": 102.04
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 84.83
+        "prix": 90.62
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -135,7 +135,7 @@
       },
       "6239478": {
         "nom": "LEGO Minecraft 21186 Le château de glace",
-        "prix": 77.16
+        "prix": 99.99
       },
       "5231833": {
         "nom": "LEGO Minecraft 21160 L'attaque du villageois",
@@ -247,7 +247,7 @@
       },
       "5143691": {
         "nom": "LEGO Creator 10266 NASA Apollo 11 Module lunaire",
-        "prix": 101.99
+        "prix": 108.9
       },
       "6239590": {
         "nom": "LEGO City 60337 Train de voyageurs express",
@@ -380,6 +380,10 @@
       "5906092": {
         "nom": "LEGO Disney 43202 La maison Madrigal",
         "prix": 95.21
+      },
+      "13023593": {
+        "nom": "LEGO Disney 43238 Le château de glace d'Elsa",
+        "prix": 64.99
       }
     },
     "Top promo électroménager": {
@@ -701,19 +705,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T13:00:00+00:00",
+      "dernier_ok": "2026-12-03T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T13:00:00+00:00",
+      "dernier_ok": "2026-12-03T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T13:00:00+00:00",
+      "dernier_ok": "2026-12-03T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
