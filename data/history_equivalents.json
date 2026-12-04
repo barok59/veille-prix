@@ -35,7 +35,7 @@
       },
       "5240588": {
         "nom": "Teka HLB 8400 (Noir)",
-        "prix": 444.8
+        "prix": 447.49
       },
       "2583218": {
         "nom": "AEG BP5014321M (Inox)",
@@ -59,7 +59,7 @@
       },
       "4383814": {
         "nom": "Whirlpool AKZ 96290/IX (Inox)",
-        "prix": 499.99
+        "prix": 599.0
       },
       "3061282": {
         "nom": "Siemens CM633GBW1 (Blanc)",
@@ -83,7 +83,7 @@
       },
       "4539859": {
         "nom": "Whirlpool AKZ9 6290/NB (Noir)",
-        "prix": 519.99
+        "prix": 579.99
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
@@ -91,7 +91,7 @@
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 529.86
+        "prix": 533.0
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -243,7 +243,7 @@
       },
       "5132115": {
         "nom": "Electrolux KOEAP31WT (Noir)",
-        "prix": 1289.99
+        "prix": 1295.6
       },
       "4578609": {
         "nom": "Asko OP8678G (Noir)",
@@ -263,7 +263,7 @@
       },
       "3316161": {
         "nom": "SMEG DOSP6390X (Inox)",
-        "prix": 1559.99
+        "prix": 1787.99
       },
       "3708537": {
         "nom": "Siemens HB674GBS1 (Inox)",
@@ -304,6 +304,14 @@
       "4411794": {
         "nom": "Sauter SOP5585X (Inox)",
         "prix": 802.69
+      },
+      "12937221": {
+        "nom": "Siemens HB776G3B1S (Noir)",
+        "prix": 972.37
+      },
+      "4307893": {
+        "nom": "AEG BPE742320M (Inox)",
+        "prix": 1887.56
       }
     },
     "Lave-vaisselle 60 cm": {
@@ -357,7 +365,7 @@
       },
       "11162960": {
         "nom": "Whirlpool W7FHP33 Vit",
-        "prix": 509.38
+        "prix": 509.46
       },
       "11991480": {
         "nom": "Whirlpool W7FHS41 Vit",
@@ -509,7 +517,7 @@
       },
       "12761153": {
         "nom": "Siemens SN23EC03ME Inox",
-        "prix": 855.86
+        "prix": 852.47
       },
       "12903347": {
         "nom": "Siemens SN25ZI08CE Inox",
@@ -553,7 +561,7 @@
       },
       "5978920": {
         "nom": "Beko BDFN26640XC Vit",
-        "prix": 619.0
+        "prix": 676.86
       },
       "16655866": {
         "nom": "Teka DFS76850 (Argent)",
@@ -611,11 +619,11 @@
       },
       "5447300": {
         "nom": "Roblin Ikos 900 (Noir)",
-        "prix": 439.99
+        "prix": 599.0
       },
       "5863128": {
         "nom": "Elica Aplomb 90cm (Blanc)",
-        "prix": 378.99
+        "prix": 468.75
       },
       "4832486": {
         "nom": "Electrolux LFT419W (Blanc)",
@@ -655,7 +663,7 @@
       },
       "1303307": {
         "nom": "Elica Galaxy 80cm (Noir)",
-        "prix": 569.99
+        "prix": 698.68
       },
       "1020705": {
         "nom": "AEG X59143MD0 (Inox)",
@@ -671,15 +679,15 @@
       },
       "3131402": {
         "nom": "SMEG KSED95XE (Inox)",
-        "prix": 479.99
+        "prix": 498.68
       },
       "3728942": {
         "nom": "Franke Smart 80cm Murale (Noir)",
-        "prix": 479.99
+        "prix": 790.0
       },
       "14933541": {
         "nom": "SMEG Victoria KSED95MBL 90cm Black",
-        "prix": 489.99
+        "prix": 598.68
       },
       "3792613": {
         "nom": "Elica Emerald Grezzo 90cm (Blanc)",
@@ -707,7 +715,7 @@
       },
       "5025705": {
         "nom": "Elica Thin 90cm (Inox)",
-        "prix": 589.99
+        "prix": 798.53
       },
       "5598133": {
         "nom": "Klarstein Valeria 90cm (Blanc)",
@@ -731,7 +739,7 @@
       },
       "1735419": {
         "nom": "Eico Sweet P 85cm (Blanc)",
-        "prix": 659.99
+        "prix": 667.8
       },
       "5248950": {
         "nom": "Klarstein Royal Flush 90cm (Noir)",
@@ -739,11 +747,11 @@
       },
       "5375315": {
         "nom": "SMEG KV28N (Noir)",
-        "prix": 689.99
+        "prix": 778.68
       },
       "3785722": {
         "nom": "Falmec Flipper 85cm Murale (Noir)",
-        "prix": 719.99
+        "prix": 799.99
       },
       "2708893": {
         "nom": "Elica Sweet 85cm (Gris)",
@@ -755,7 +763,7 @@
       },
       "5762504": {
         "nom": "Teka DLV 98660 TOS (Gris)",
-        "prix": 745.07
+        "prix": 679.54
       },
       "2708895": {
         "nom": "Elica Sweet 85cm (Crème)",
@@ -767,7 +775,7 @@
       },
       "15796325": {
         "nom": "AEG GV77D91ST (Noir)",
-        "prix": 809.99
+        "prix": 849.99
       },
       "3784865": {
         "nom": "Falmec Quasar LED 90cm Murale (Noir)",
@@ -783,11 +791,11 @@
       },
       "3799008": {
         "nom": "Elica Acuta 100cm (Inox)",
-        "prix": 829.99
+        "prix": 837.4
       },
       "3784876": {
         "nom": "Falmec Lumen 800 90cm Murale (Inox)",
-        "prix": 829.99
+        "prix": 885.63
       },
       "2651498": {
         "nom": "Rangemaster Flat Hood 90cm (Noir)",
@@ -852,6 +860,14 @@
       "5038704": {
         "nom": "Klarstein Mirage 90cm (Noir)",
         "prix": 372.99
+      },
+      "5134914": {
+        "nom": "Elica Elite 35 60cm (Inox)",
+        "prix": 318.27
+      },
+      "4833660": {
+        "nom": "Franke Smart FSMA 905 BK 90cm (Noir)",
+        "prix": 833.0
       }
     },
     "Four vapeur 60 cm": {
@@ -861,7 +877,7 @@
       },
       "3150526": {
         "nom": "SMEG SF6381X (Inox)",
-        "prix": 326.05
+        "prix": 326.08
       },
       "5341365": {
         "nom": "Electrolux EOF3H40X (Inox)",
@@ -953,7 +969,7 @@
       },
       "4278258": {
         "nom": "SMEG SF6905X1 (Inox)",
-        "prix": 639.99
+        "prix": 649.0
       },
       "5051058": {
         "nom": "Whirlpool W7 OS4 4S1 H (Noir)",
@@ -1030,6 +1046,10 @@
       "5240520": {
         "nom": "Amica ED37610B (Noir)",
         "prix": 438.9
+      },
+      "16062553": {
+        "nom": "Cecotec M226000 (Blanc)",
+        "prix": 324.01
       }
     },
     "Plaque induction 80 cm flex": {
@@ -1055,7 +1075,7 @@
       },
       "5876382": {
         "nom": "Electrolux LIL83443 (Noir)",
-        "prix": 541.1
+        "prix": 541.52
       },
       "16104331": {
         "nom": "Electrolux LIL83441 (Noir)",
@@ -1127,7 +1147,7 @@
       },
       "15597276": {
         "nom": "Bosch PIV831HB1E (Noir)",
-        "prix": 637.69
+        "prix": 638.0
       },
       "4845320": {
         "nom": "Electrolux EIV835 (Noir)",
@@ -1279,7 +1299,7 @@
       },
       "13618702": {
         "nom": "Bosch PIE811BB5E (Noir)",
-        "prix": 805.43
+        "prix": 809.0
       },
       "16901956": {
         "nom": "AEG IKK84443FB (Black)",
@@ -1299,11 +1319,11 @@
       },
       "4760132": {
         "nom": "Electrolux EIT814 (Noir)",
-        "prix": 849.99
+        "prix": 914.89
       },
       "4000743": {
         "nom": "Siemens EX875LVC1E (Noir)",
-        "prix": 853.87
+        "prix": 784.84
       },
       "16104399": {
         "nom": "Hotpoint HT1090BA (Noir)",
@@ -1323,7 +1343,7 @@
       },
       "5132018": {
         "nom": "AEG IAE84411XB (Inox)",
-        "prix": 890.0
+        "prix": 1144.95
       },
       "5121341": {
         "nom": "Electrolux EIS824 (Noir)",
@@ -1380,6 +1400,14 @@
       "15793642": {
         "nom": "Electrolux EIS87553IZ (Noir)",
         "prix": 999.0
+      },
+      "4837152": {
+        "nom": "Electrolux EIV83443BW (Blanc)",
+        "prix": 836.57
+      },
+      "4236695": {
+        "nom": "Bosch PXV875DC1E (Noir)",
+        "prix": 981.4
       }
     },
     "Frigo 1 porte 60 cm sans congelateur": {
@@ -1401,7 +1429,7 @@
       },
       "15793664": {
         "nom": "Hisense RL3K370SAIE (Gris)",
-        "prix": 559.79
+        "prix": 557.77
       },
       "16707446": {
         "nom": "Bomann VS7372 (Acier inoxydable)",
@@ -1425,7 +1453,7 @@
       },
       "15922420": {
         "nom": "SMEG RC18XDNE (Argent)",
-        "prix": 799.99
+        "prix": 829.99
       },
       "16528683": {
         "nom": "Bosch KSN36VWDG",
@@ -1473,7 +1501,7 @@
       },
       "16701253": {
         "nom": "Samsung RR70H39CDTEF (Acier inoxydable)",
-        "prix": 819.99
+        "prix": 896.99
       },
       "16707354": {
         "nom": "Samsung RB34C670DWW (Blanc)",
@@ -1593,7 +1621,7 @@
       },
       "5480033": {
         "nom": "Siemens KS36VAIDP (Acier inoxydable)",
-        "prix": 1169.99
+        "prix": 1219.0
       },
       "5635940": {
         "nom": "SMEG FAB28RBL5 (Noir)",
@@ -1633,43 +1661,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T13:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
