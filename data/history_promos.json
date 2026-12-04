@@ -299,7 +299,7 @@
       },
       "11129613": {
         "nom": "LEGO Harry Potter 76416 La valise de Quidditch",
-        "prix": 83.76
+        "prix": 84.02
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
@@ -737,19 +737,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T20:00:00+00:00",
+      "dernier_ok": "2026-12-04T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T20:00:00+00:00",
+      "dernier_ok": "2026-12-04T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T20:00:00+00:00",
+      "dernier_ok": "2026-12-04T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
