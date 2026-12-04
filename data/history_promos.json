@@ -387,7 +387,7 @@
       },
       "4996463": {
         "nom": "LEGO Friends 41369 La maison de Mia",
-        "prix": 108.76
+        "prix": 114.06
       },
       "13308336": {
         "nom": "LEGO Star Wars 75396 Évasion du Sarlacc",
@@ -737,19 +737,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T18:00:00+00:00",
+      "dernier_ok": "2026-12-04T20:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T18:00:00+00:00",
+      "dernier_ok": "2026-12-04T20:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T18:00:00+00:00",
+      "dernier_ok": "2026-12-04T20:00:00+00:00",
       "libelle": "mode promos"
     }
   }
