@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.41
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 102.04
+        "prix": 105.61
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 90.62
+        "prix": 94.13
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -392,6 +392,30 @@
       "13308336": {
         "nom": "LEGO Star Wars 75396 Évasion du Sarlacc",
         "prix": 89.9
+      },
+      "13522296": {
+        "nom": "LEGO DC 76328 Classic Batmobile",
+        "prix": 200.0
+      },
+      "13778989": {
+        "nom": "LEGO Star Wars 75374 Onyx Cinder",
+        "prix": 100.0
+      },
+      "6239493": {
+        "nom": "LEGO Harry Potter 76407 La cabane hurlante et le saule cogneur",
+        "prix": 134.68
+      },
+      "13649613": {
+        "nom": "LEGO Icons 10391 Vers la lune avec Pharrell Williams",
+        "prix": 120.0
+      },
+      "13308325": {
+        "nom": "LEGO 75395 Star Wars Calendrier de l'Avent 2024",
+        "prix": 61.98
+      },
+      "4353479": {
+        "nom": "LEGO Architecture 21036 Arc De Triomphe",
+        "prix": 135.0
       }
     },
     "Top promo électroménager": {
@@ -541,7 +565,7 @@
       },
       "4819920": {
         "nom": "Electrolux EGG6407K (Noir)",
-        "prix": 174.91
+        "prix": 176.21
       },
       "9276319": {
         "nom": "Electrolux EIV95550 (Noir)",
@@ -713,19 +737,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T10:00:00+00:00",
+      "dernier_ok": "2026-12-04T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T10:00:00+00:00",
+      "dernier_ok": "2026-12-04T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T10:00:00+00:00",
+      "dernier_ok": "2026-12-04T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
