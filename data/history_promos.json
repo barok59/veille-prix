@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 79.0
+        "prix": 89.9
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -388,6 +388,10 @@
       "4996463": {
         "nom": "LEGO Friends 41369 La maison de Mia",
         "prix": 108.76
+      },
+      "13308336": {
+        "nom": "LEGO Star Wars 75396 Évasion du Sarlacc",
+        "prix": 89.9
       }
     },
     "Top promo électroménager": {
@@ -709,19 +713,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T22:00:00+00:00",
+      "dernier_ok": "2026-12-04T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T22:00:00+00:00",
+      "dernier_ok": "2026-12-04T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-03T22:00:00+00:00",
+      "dernier_ok": "2026-12-04T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
