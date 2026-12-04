@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T09:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T08:00:00+00:00",
+      "dernier_ok": "2026-12-04T09:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -65,5 +65,6 @@
   "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-hcr3818enmm-467-l-no-frost-3474968": "Réfrigérateur multi-portes Haier HCR3818ENMM - 467L, No Frost",
   "https://www.dealabs.com/bons-plans/refrigerateur-congelateur-samsung-rb34c600csa-classe-c-344l-186cm-3475551": "Réfrigérateur congélateur Samsung RB34C600CSA Classe C - 344L - 186cm (Vendeurs Tiers)",
   "https://www.dealabs.com/bons-plans/unidaysedenredmacif-refrigerateur-bespoke-ai-combine-space-max-samsung-rb34c600csa-classe-c-344l-186cm-via-odr-50eur-et-reprise-25eur-3475708": "[Unidays/Edenred/MACIF] Réfrigérateur Bespoke AI Combiné Space Max Samsung RB34C600CSA Classe C - 344L (Via ODR 50€ et reprise 25€)",
-  "https://www.dealabs.com/bons-plans/refrigerateur-combine-samsung-rb38c603cs9ef-3478093": "Réfrigérateur combiné Samsung rb38c603cs9/ef - 390L"
+  "https://www.dealabs.com/bons-plans/refrigerateur-combine-samsung-rb38c603cs9ef-3478093": "Réfrigérateur combiné Samsung rb38c603cs9/ef - 390L",
+  "https://www.dealabs.com/bons-plans/four-encastrable-beko-bbie12100x-72-l-chaleur-brassee-6-fonctions-3478342": "Four encastrable Beko BBIE12100X - 72 L, chaleur brassée, 6 fonctions"
 }
