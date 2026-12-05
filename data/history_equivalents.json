@@ -35,7 +35,7 @@
       },
       "5240588": {
         "nom": "Teka HLB 8400 (Noir)",
-        "prix": 447.49
+        "prix": 455.1
       },
       "2583218": {
         "nom": "AEG BP5014321M (Inox)",
@@ -353,7 +353,7 @@
       },
       "11162961": {
         "nom": "Whirlpool W7FHS31S (Inox)",
-        "prix": 457.21
+        "prix": 449.82
       },
       "7136686": {
         "nom": "Brandt DSF14524W Vit",
@@ -365,7 +365,7 @@
       },
       "11162960": {
         "nom": "Whirlpool W7FHP33 Vit",
-        "prix": 506.03
+        "prix": 478.99
       },
       "11991480": {
         "nom": "Whirlpool W7FHS41 Vit",
@@ -517,7 +517,7 @@
       },
       "12761153": {
         "nom": "Siemens SN23EC03ME Inox",
-        "prix": 856.97
+        "prix": 856.46
       },
       "12903347": {
         "nom": "Siemens SN25ZI08CE Inox",
@@ -577,7 +577,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 635.36
+        "prix": 647.41
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -651,7 +651,7 @@
       },
       "5130033": {
         "nom": "Electrolux LFV319K (Noir)",
-        "prix": 539.99
+        "prix": 516.63
       },
       "4603746": {
         "nom": "Respekta CH24090SA (Noir)",
@@ -751,7 +751,7 @@
       },
       "3785722": {
         "nom": "Falmec Flipper 85cm Murale (Noir)",
-        "prix": 799.99
+        "prix": 727.98
       },
       "2708893": {
         "nom": "Elica Sweet 85cm (Gris)",
@@ -1049,7 +1049,7 @@
       },
       "16062553": {
         "nom": "Cecotec M226000 (Blanc)",
-        "prix": 349.25
+        "prix": 336.85
       }
     },
     "Plaque induction 80 cm flex": {
@@ -1163,7 +1163,7 @@
       },
       "16223127": {
         "nom": "Electrolux CIL83441 (Noir)",
-        "prix": 633.06
+        "prix": 646.42
       },
       "16901949": {
         "nom": "Electrolux EIV85453 (Noir)",
@@ -1187,7 +1187,7 @@
       },
       "5876515": {
         "nom": "Electrolux EIV85443 (Noir)",
-        "prix": 642.84
+        "prix": 641.65
       },
       "13343725": {
         "nom": "Siemens EX877HVC1E (Noir)",
@@ -1195,7 +1195,7 @@
       },
       "13115384": {
         "nom": "Bosch PVS831HB1E (Noir)",
-        "prix": 710.55
+        "prix": 704.31
       },
       "3892831": {
         "nom": "Novy 1754 Confort Induction (Noir)",
@@ -1207,7 +1207,7 @@
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
-        "prix": 825.0
+        "prix": 827.6
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
@@ -1223,7 +1223,7 @@
       },
       "5272008": {
         "nom": "Electrolux KIS82449 (Noir)",
-        "prix": 720.65
+        "prix": 658.88
       },
       "3759862": {
         "nom": "Neff T59PT60X0 (Noir)",
@@ -1299,7 +1299,7 @@
       },
       "13618702": {
         "nom": "Bosch PIE811BB5E (Noir)",
-        "prix": 948.0
+        "prix": 940.0
       },
       "16901956": {
         "nom": "AEG IKK84443FB (Black)",
@@ -1403,7 +1403,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 861.2
+        "prix": 866.28
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1425,7 +1425,7 @@
       },
       "16969141": {
         "nom": "Hisense RL415N4AWC (Blanc)",
-        "prix": 634.7
+        "prix": 634.87
       },
       "15793664": {
         "nom": "Hisense RL3K370SAIE (Gris)",
@@ -1577,7 +1577,7 @@
       },
       "16461988": {
         "nom": "Whirlpool WHMLF6442XP4E",
-        "prix": 922.7
+        "prix": 894.78
       },
       "16526736": {
         "nom": "TCL RC521CXE0 (Acier inoxydable)",
@@ -1661,43 +1661,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T13:00:00+00:00",
+      "dernier_ok": "2026-12-05T19:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
