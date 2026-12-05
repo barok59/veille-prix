@@ -299,7 +299,7 @@
       },
       "11129613": {
         "nom": "LEGO Harry Potter 76416 La valise de Quidditch",
-        "prix": 84.02
+        "prix": 89.05
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
@@ -416,6 +416,10 @@
       "4353479": {
         "nom": "LEGO Architecture 21036 Arc De Triomphe",
         "prix": 135.0
+      },
+      "13552582": {
+        "nom": "LEGO DREAMZzz 71485 Mateo et le robot de combat chevalier Z-Blob",
+        "prix": 99.95
       }
     },
     "Top promo électroménager": {
@@ -581,7 +585,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 219.89
+        "prix": 220.0
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -737,19 +741,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T21:00:00+00:00",
+      "dernier_ok": "2026-12-05T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T21:00:00+00:00",
+      "dernier_ok": "2026-12-05T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-04T21:00:00+00:00",
+      "dernier_ok": "2026-12-05T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
