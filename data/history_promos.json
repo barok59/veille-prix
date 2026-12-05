@@ -553,7 +553,7 @@
       },
       "4519228": {
         "nom": "Cata CIB 6021 BK (Noir)",
-        "prix": 168.82
+        "prix": 135.0
       },
       "16713741": {
         "nom": "Candy CIE854MCBB (Noir)",
@@ -741,19 +741,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T08:00:00+00:00",
+      "dernier_ok": "2026-12-05T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T08:00:00+00:00",
+      "dernier_ok": "2026-12-05T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T08:00:00+00:00",
+      "dernier_ok": "2026-12-05T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
