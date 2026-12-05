@@ -399,7 +399,7 @@
       },
       "13778989": {
         "nom": "LEGO Star Wars 75374 Onyx Cinder",
-        "prix": 100.0
+        "prix": 122.2
       },
       "6239493": {
         "nom": "LEGO Harry Potter 76407 La cabane hurlante et le saule cogneur",
@@ -741,19 +741,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T19:00:00+00:00",
+      "dernier_ok": "2026-12-05T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T19:00:00+00:00",
+      "dernier_ok": "2026-12-05T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-05T19:00:00+00:00",
+      "dernier_ok": "2026-12-05T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
