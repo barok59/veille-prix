@@ -87,7 +87,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 561.6
+        "prix": 574.05
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
@@ -353,7 +353,7 @@
       },
       "11162961": {
         "nom": "Whirlpool W7FHS31S (Inox)",
-        "prix": 456.77
+        "prix": 449.82
       },
       "7136686": {
         "nom": "Brandt DSF14524W Vit",
@@ -517,7 +517,7 @@
       },
       "12761153": {
         "nom": "Siemens SN23EC03ME Inox",
-        "prix": 856.8
+        "prix": 857.58
       },
       "12903347": {
         "nom": "Siemens SN25ZI08CE Inox",
@@ -577,7 +577,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 637.51
+        "prix": 645.0
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -941,7 +941,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 561.6
+        "prix": 574.05
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1049,7 +1049,7 @@
       },
       "16062553": {
         "nom": "Cecotec M226000 (Blanc)",
-        "prix": 345.29
+        "prix": 340.51
       }
     },
     "Plaque induction 80 cm flex": {
@@ -1163,7 +1163,7 @@
       },
       "16223127": {
         "nom": "Electrolux CIL83441 (Noir)",
-        "prix": 646.42
+        "prix": 641.46
       },
       "16901949": {
         "nom": "Electrolux EIV85453 (Noir)",
@@ -1207,7 +1207,7 @@
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
-        "prix": 825.85
+        "prix": 798.85
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
@@ -1403,7 +1403,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 855.96
+        "prix": 853.74
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1661,43 +1661,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T13:00:00+00:00",
+      "dernier_ok": "2026-12-06T19:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
