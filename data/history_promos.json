@@ -7,7 +7,7 @@
       },
       "13308334": {
         "nom": "LEGO Star Wars 75394 Imperial Star Destroyer",
-        "prix": 144.49
+        "prix": 151.99
       },
       "14879663": {
         "nom": "LEGO ONE PIECE 75640 Le restaurant flottant Baratie",
@@ -51,7 +51,7 @@
       },
       "16161671": {
         "nom": "LEGO Icons 11389 Project Hail Mary",
-        "prix": 89.69
+        "prix": 91.99
       },
       "5784527": {
         "nom": "LEGO Creator 31119 Grande Roue",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 105.61
+        "prix": 85.0
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -291,7 +291,7 @@
       },
       "4857238": {
         "nom": "LEGO Harry Potter 75954 La Grande Salle du château de Poudlard",
-        "prix": 179.99
+        "prix": 159.99
       },
       "13308331": {
         "nom": "LEGO Technic 42176 Voiture de course Porsche GT4 E-performance",
@@ -331,7 +331,7 @@
       },
       "11121031": {
         "nom": "LEGO Harry Potter 76415 La bataille de Poudlard",
-        "prix": 112.67
+        "prix": 124.21
       },
       "17070921": {
         "nom": "LEGO Other 72306 PlayStation",
@@ -379,7 +379,7 @@
       },
       "5906092": {
         "nom": "LEGO Disney 43202 La maison Madrigal",
-        "prix": 95.21
+        "prix": 95.54
       },
       "13023593": {
         "nom": "LEGO Disney 43238 Le château de glace d'Elsa",
@@ -420,6 +420,34 @@
       "13552582": {
         "nom": "LEGO DREAMZzz 71485 Mateo et le robot de combat chevalier Z-Blob",
         "prix": 99.95
+      },
+      "16477883": {
+        "nom": "LEGO ONE PIECE 75646 Vaisseau Marin de Garp",
+        "prix": 104.99
+      },
+      "13113556": {
+        "nom": "LEGO Icons 10333 Lord of the Rings: Barad-dûr",
+        "prix": 412.99
+      },
+      "16593290": {
+        "nom": "LEGO Icons 11377 The Lord of the Rings: Minas Tirith™",
+        "prix": 583.99
+      },
+      "4779612": {
+        "nom": "LEGO Technic 42080 Abatteuse-façonneuse forestière",
+        "prix": 185.38
+      },
+      "5135326": {
+        "nom": "LEGO Friends 41380 Le centre de sauvetage du phare",
+        "prix": 84.29
+      },
+      "14924162": {
+        "nom": "LEGO Star Wars 75428 Battle Droid™ avec STAP",
+        "prix": 118.99
+      },
+      "5821740": {
+        "nom": "LEGO Creator 10279 Volkswagen T2 Camper Van",
+        "prix": 209.9
       }
     },
     "Top promo électroménager": {
@@ -473,7 +501,7 @@
       },
       "3186216": {
         "nom": "Siemens ET645HN17E (Inox)",
-        "prix": 223.82
+        "prix": 188.92
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
@@ -734,6 +762,14 @@
       "1825048": {
         "nom": "Beko HIC64403T (Noir)",
         "prix": 179.99
+      },
+      "5962201": {
+        "nom": "Klarstein Goldflame 3 (Noir)",
+        "prix": 173.59
+      },
+      "6013071": {
+        "nom": "Klarstein Delicatessa 90 Slim (Noir)",
+        "prix": 366.09
       }
     }
   },
@@ -741,19 +777,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T18:00:00+00:00",
+      "dernier_ok": "2026-12-07T20:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T18:00:00+00:00",
+      "dernier_ok": "2026-12-07T20:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T18:00:00+00:00",
+      "dernier_ok": "2026-12-07T20:00:00+00:00",
       "libelle": "mode promos"
     }
   }
