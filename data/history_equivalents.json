@@ -87,11 +87,11 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 563.6
+        "prix": 563.08
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 531.27
+        "prix": 531.43
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -107,7 +107,7 @@
       },
       "5237668": {
         "nom": "Candy FCT686X WIFI (Inox)",
-        "prix": 319.99
+        "prix": 311.0
       },
       "4994174": {
         "nom": "Whirlpool OAKZ9 156 P IX (Inox)",
@@ -223,7 +223,7 @@
       },
       "4302120": {
         "nom": "De Dietrich DOP7350X (Inox)",
-        "prix": 799.0
+        "prix": 899.0
       },
       "12415166": {
         "nom": "Siemens CS736G1B1",
@@ -445,7 +445,7 @@
       },
       "14596124": {
         "nom": "Siemens SN43ES22CE",
-        "prix": 649.99
+        "prix": 649.98
       },
       "7136667": {
         "nom": "Beko BDFN26640WC Vit",
@@ -517,7 +517,7 @@
       },
       "12761153": {
         "nom": "Siemens SN23EC03ME Inox",
-        "prix": 857.58
+        "prix": 858.16
       },
       "12903347": {
         "nom": "Siemens SN25ZI08CE Inox",
@@ -651,7 +651,7 @@
       },
       "5130033": {
         "nom": "Electrolux LFV319K (Noir)",
-        "prix": 533.04
+        "prix": 536.62
       },
       "4603746": {
         "nom": "Respekta CH24090SA (Noir)",
@@ -751,7 +751,7 @@
       },
       "3785722": {
         "nom": "Falmec Flipper 85cm Murale (Noir)",
-        "prix": 727.98
+        "prix": 799.99
       },
       "2708893": {
         "nom": "Elica Sweet 85cm (Gris)",
@@ -949,7 +949,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 563.6
+        "prix": 563.08
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1057,7 +1057,7 @@
       },
       "16062553": {
         "nom": "Cecotec M226000 (Blanc)",
-        "prix": 345.29
+        "prix": 339.06
       },
       "5200699": {
         "nom": "Bosch HRA558BS1S (Inox)",
@@ -1127,7 +1127,7 @@
       },
       "15114721": {
         "nom": "Electrolux EIS82453 (Noir)",
-        "prix": 809.54
+        "prix": 736.69
       },
       "3430527": {
         "nom": "Airlux ATI83BK (Noir)",
@@ -1199,7 +1199,7 @@
       },
       "5876515": {
         "nom": "Electrolux EIV85443 (Noir)",
-        "prix": 639.72
+        "prix": 637.56
       },
       "13343725": {
         "nom": "Siemens EX877HVC1E (Noir)",
@@ -1215,7 +1215,7 @@
       },
       "4077123": {
         "nom": "Siemens EX845LYC1E (Inox)",
-        "prix": 739.0
+        "prix": 1189.89
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
@@ -1243,7 +1243,7 @@
       },
       "3708412": {
         "nom": "Siemens EX875LYC1E (Noir)",
-        "prix": 680.05
+        "prix": 813.73
       },
       "16713782": {
         "nom": "Neff T58STF1L0 (Black)",
@@ -1347,7 +1347,7 @@
       },
       "3705604": {
         "nom": "Siemens EX975LXC1E (Noir)",
-        "prix": 859.23
+        "prix": 877.69
       },
       "4760133": {
         "nom": "Electrolux EIT913 (Noir)",
@@ -1415,7 +1415,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 853.74
+        "prix": 848.01
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1437,11 +1437,11 @@
       },
       "16969141": {
         "nom": "Hisense RL415N4AWC (Blanc)",
-        "prix": 635.17
+        "prix": 643.5
       },
       "15793664": {
         "nom": "Hisense RL3K370SAIE (Gris)",
-        "prix": 548.68
+        "prix": 555.75
       },
       "16707446": {
         "nom": "Bomann VS7372 (Acier inoxydable)",
@@ -1521,7 +1521,7 @@
       },
       "16680922": {
         "nom": "Whirlpool WHMLF6444XP6E (Acier inoxydable)",
-        "prix": 879.13
+        "prix": 886.08
       },
       "16164068": {
         "nom": "AEG RKB333E2DW (Blanc)",
@@ -1529,7 +1529,7 @@
       },
       "16707436": {
         "nom": "Hisense RL3K370SAIE1 (Acier inoxydable)",
-        "prix": 821.63
+        "prix": 849.02
       },
       "16707371": {
         "nom": "Haier HDPW5618DNPD (Noir)",
@@ -1625,7 +1625,7 @@
       },
       "16473554": {
         "nom": "Bomann KG7354IX",
-        "prix": 1126.64
+        "prix": 1137.91
       },
       "15853109": {
         "nom": "Electrolux LRS3DE39W (Blanc)",
@@ -1673,43 +1673,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T09:00:00+00:00",
+      "dernier_ok": "2026-12-07T13:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
