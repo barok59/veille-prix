@@ -653,7 +653,7 @@
       },
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
-        "prix": 198.6
+        "prix": 202.57
       },
       "16062406": {
         "nom": "Electrolux EGG75372M",
@@ -741,19 +741,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T21:00:00+00:00",
+      "dernier_ok": "2026-12-07T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T21:00:00+00:00",
+      "dernier_ok": "2026-12-07T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T21:00:00+00:00",
+      "dernier_ok": "2026-12-07T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
