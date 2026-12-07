@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T16:00:00+00:00",
+      "dernier_ok": "2026-12-07T17:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T16:00:00+00:00",
+      "dernier_ok": "2026-12-07T17:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -72,5 +72,6 @@
   "https://www.dealabs.com/bons-plans/lave-vaisselle-pose-libre-comfee-cdwpf1201pw-we-eu-12-couverts-8-programmes-wifi-classe-e-via-coupon-3478894": "Lave-vaisselle pose libre Comfee’ (CDWPF1201PW-WE-EU) - 12 couverts, 8 programmes, WiFi, Classe E (via coupon)",
   "https://www.dealabs.com/bons-plans/refrigerateur-congelateur-tcl-rf225bid0fr-173-l-121-l-congelateur-52-l-classe-d-16915eur-avec-joyplus-3479124": "Réfrigérateur Congélateur TCL RF225BID0FR - 173 L, 121 L + congélateur 52 L, classe D (169,15€ avec JoyPlus)",
   "https://www.dealabs.com/bons-plans/klarstein-plaque-induction-avec-hotte-integree-4-feux-3479148": "Plaque Induction avec Hotte Intégrée 4 Feux Klarstein",
-  "https://www.dealabs.com/bons-plans/refrigerateur-combine-avec-congelateur-tcl-rf340bwe0-2-portes-340-l-total-no-frost-blanc-via-odr-de-50eur-3479678": "Réfrigérateur combiné avec congélateur TCL RF340BWE0 - 2 portes, 340 L, Total No Frost, Blanc (via ODR de 50€)"
+  "https://www.dealabs.com/bons-plans/refrigerateur-combine-avec-congelateur-tcl-rf340bwe0-2-portes-340-l-total-no-frost-blanc-via-odr-de-50eur-3479678": "Réfrigérateur combiné avec congélateur TCL RF340BWE0 - 2 portes, 340 L, Total No Frost, Blanc (via ODR de 50€)",
+  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3480495": "Réfrigérateur américain Xiaomi Mijia Side-by-Side 621 L - No Frost, 35 dB, Inverter, Ag⁺ Fresh, connecté Xiaomi Home"
 }
