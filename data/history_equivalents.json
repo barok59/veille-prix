@@ -87,11 +87,11 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 574.05
+        "prix": 563.6
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 530.95
+        "prix": 531.27
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -307,7 +307,7 @@
       },
       "12937221": {
         "nom": "Siemens HB776G3B1S (Noir)",
-        "prix": 1006.06
+        "prix": 1103.0
       },
       "4307893": {
         "nom": "AEG BPE742320M (Inox)",
@@ -561,7 +561,7 @@
       },
       "5978920": {
         "nom": "Beko BDFN26640XC Vit",
-        "prix": 619.0
+        "prix": 676.86
       },
       "16655866": {
         "nom": "Teka DFS76850 (Argent)",
@@ -577,7 +577,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 645.0
+        "prix": 644.0
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -603,7 +603,7 @@
       },
       "5019971": {
         "nom": "Klarstein Aurora Eco 90cm (Noir)",
-        "prix": 331.99
+        "prix": 218.64
       },
       "5863186": {
         "nom": "Elica Shy-S 90cm (Noir)",
@@ -651,7 +651,7 @@
       },
       "5130033": {
         "nom": "Electrolux LFV319K (Noir)",
-        "prix": 536.62
+        "prix": 533.04
       },
       "4603746": {
         "nom": "Respekta CH24090SA (Noir)",
@@ -843,7 +843,7 @@
       },
       "4118476": {
         "nom": "vidaXL 242722 (Noir)",
-        "prix": 254.46
+        "prix": 293.99
       },
       "4986662": {
         "nom": "vidaXL 50662 (Inox)",
@@ -859,7 +859,7 @@
       },
       "5038704": {
         "nom": "Klarstein Mirage 90cm (Noir)",
-        "prix": 372.99
+        "prix": 286.04
       },
       "5134914": {
         "nom": "Elica Elite 35 60cm (Inox)",
@@ -868,6 +868,14 @@
       "4833660": {
         "nom": "Franke Smart FSMA 905 BK 90cm (Noir)",
         "prix": 684.0
+      },
+      "5762936": {
+        "nom": "Klarstein Eleonora 90cm (Noir)",
+        "prix": 252.13
+      },
+      "4685965": {
+        "nom": "Ciarra CBCS9102 (Inox)",
+        "prix": 319.99
       }
     },
     "Four vapeur 60 cm": {
@@ -941,7 +949,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 574.05
+        "prix": 563.6
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1049,7 +1057,11 @@
       },
       "16062553": {
         "nom": "Cecotec M226000 (Blanc)",
-        "prix": 340.51
+        "prix": 345.29
+      },
+      "5200699": {
+        "nom": "Bosch HRA558BS1S (Inox)",
+        "prix": null
       }
     },
     "Plaque induction 80 cm flex": {
@@ -1207,7 +1219,7 @@
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
-        "prix": 798.85
+        "prix": 797.9
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
@@ -1287,7 +1299,7 @@
       },
       "9276318": {
         "nom": "Electrolux EIV84550 (Noir)",
-        "prix": 1148.78
+        "prix": 858.54
       },
       "4485981": {
         "nom": "Siemens EX875LYV1E (Noir)",
@@ -1387,7 +1399,7 @@
       },
       "15851292": {
         "nom": "AEG TI84IB30FZ (SaphirMatt)",
-        "prix": 1029.99
+        "prix": 1017.47
       },
       "15113418": {
         "nom": "AEG Tii84b00fz (Noir)",
@@ -1417,7 +1429,7 @@
       },
       "7574984": {
         "nom": "Beko B3RMLNE444HXB (Acier inoxydable)",
-        "prix": 542.87
+        "prix": 548.66
       },
       "19686350": {
         "nom": "Candy CNCQ2T518EG (Vert)",
@@ -1449,7 +1461,7 @@
       },
       "11561858": {
         "nom": "Samsung RR39C7AF5WW/EF (Blanc)",
-        "prix": 649.0
+        "prix": 638.0
       },
       "15922420": {
         "nom": "SMEG RC18XDNE (Argent)",
@@ -1613,7 +1625,7 @@
       },
       "16473554": {
         "nom": "Bomann KG7354IX",
-        "prix": 1115.49
+        "prix": 1126.64
       },
       "15853109": {
         "nom": "Electrolux LRS3DE39W (Blanc)",
@@ -1637,7 +1649,7 @@
       },
       "19683925": {
         "nom": "Cecotec Bolero CoolMarket Combi 322 (Acier inoxydable)",
-        "prix": 677.6
+        "prix": 553.76
       },
       "19683823": {
         "nom": "Candy CNCQ2T618CX (Acier inoxydable)",
@@ -1661,43 +1673,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T19:00:00+00:00",
+      "dernier_ok": "2026-12-07T09:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
