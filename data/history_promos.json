@@ -327,7 +327,7 @@
       },
       "5254737": {
         "nom": "LEGO City 60244 Transport d'hélicoptère de police",
-        "prix": 82.49
+        "prix": 89.99
       },
       "11121031": {
         "nom": "LEGO Harry Potter 76415 La bataille de Poudlard",
@@ -448,6 +448,10 @@
       "5821740": {
         "nom": "LEGO Creator 10279 Volkswagen T2 Camper Van",
         "prix": 209.9
+      },
+      "3431242": {
+        "nom": "LEGO Star Wars 75135 L'intercepteur Jedi d'Obi-Wan",
+        "prix": 99.9
       }
     },
     "Top promo électroménager": {
@@ -770,6 +774,14 @@
       "6013071": {
         "nom": "Klarstein Delicatessa 90 Slim (Noir)",
         "prix": 366.09
+      },
+      "5964188": {
+        "nom": "Klarstein MultiChef 4 (Noir)",
+        "prix": 159.46
+      },
+      "23476938": {
+        "nom": "Klarstein HEA16-Delaware-92L-b (Noir)",
+        "prix": 192.36
       }
     }
   },
@@ -777,19 +789,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T20:00:00+00:00",
+      "dernier_ok": "2026-12-07T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T20:00:00+00:00",
+      "dernier_ok": "2026-12-07T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-07T20:00:00+00:00",
+      "dernier_ok": "2026-12-07T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
