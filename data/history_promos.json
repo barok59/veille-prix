@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.41
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -452,6 +452,10 @@
       "3431242": {
         "nom": "LEGO Star Wars 75135 L'intercepteur Jedi d'Obi-Wan",
         "prix": 99.9
+      },
+      "844624": {
+        "nom": "LEGO Creator 10214 Tower Bridge",
+        "prix": 348.49
       }
     },
     "Top promo électroménager": {
@@ -789,19 +793,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T10:00:00+00:00",
+      "dernier_ok": "2026-12-08T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T10:00:00+00:00",
+      "dernier_ok": "2026-12-08T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T10:00:00+00:00",
+      "dernier_ok": "2026-12-08T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
