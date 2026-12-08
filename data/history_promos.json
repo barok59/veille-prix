@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.41
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 85.0
+        "prix": 96.19
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -195,7 +195,7 @@
       },
       "9844633": {
         "nom": "LEGO Jurassic World 76960 Découverte du Brachiosaurus",
-        "prix": 113.99
+        "prix": 132.58
       },
       "11794576": {
         "nom": "LEGO Star Wars 75371 Chewbacca",
@@ -455,7 +455,7 @@
       },
       "844624": {
         "nom": "LEGO Creator 10214 Tower Bridge",
-        "prix": 348.49
+        "prix": 388.91
       },
       "10702974": {
         "nom": "LEGO City 60368 Navire d'exploration arctique",
@@ -480,6 +480,10 @@
       "13552583": {
         "nom": "LEGO Disney 43244 Le palais de glace d'Elsa",
         "prix": 99.99
+      },
+      "14253419": {
+        "nom": "LEGO Star Wars 75409 Jango Fett’s Starship",
+        "prix": 209.99
       }
     },
     "Top promo électroménager": {
@@ -769,7 +773,7 @@
       },
       "14646108": {
         "nom": "Cecotec Mini Frigo GrandCooler 20000 46L",
-        "prix": 101.99
+        "prix": 119.0
       },
       "3430361": {
         "nom": "Brandt DFC6519S Silver",
@@ -821,19 +825,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T17:00:00+00:00",
+      "dernier_ok": "2026-12-08T20:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T17:00:00+00:00",
+      "dernier_ok": "2026-12-08T20:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T17:00:00+00:00",
+      "dernier_ok": "2026-12-08T20:00:00+00:00",
       "libelle": "mode promos"
     }
   }
