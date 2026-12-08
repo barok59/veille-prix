@@ -239,7 +239,7 @@
       },
       "12341261": {
         "nom": "LEGO Icons 10325 Chalet alpin",
-        "prix": 174.99
+        "prix": 175.0
       },
       "6654326": {
         "nom": "LEGO Marvel Super Heroes 76218 Sanctum Sanctorum",
@@ -456,6 +456,18 @@
       "844624": {
         "nom": "LEGO Creator 10214 Tower Bridge",
         "prix": 348.49
+      },
+      "10702974": {
+        "nom": "LEGO City 60368 Navire d'exploration arctique",
+        "prix": 149.99
+      },
+      "13200876": {
+        "nom": "LEGO Creator 31154 Animaux de la forêt : Renard roux",
+        "prix": 106.87
+      },
+      "11372973": {
+        "nom": "LEGO Sonic the Hedgehog 76994 Le défi de la boucle de la Zone Green Hill de Sonic",
+        "prix": 104.99
       }
     },
     "Top promo électroménager": {
@@ -786,6 +798,10 @@
       "23476938": {
         "nom": "Klarstein HEA16-Delaware-92L-b (Noir)",
         "prix": 192.36
+      },
+      "5549507": {
+        "nom": "Bosch KIF81PFE0 (Blanc)",
+        "prix": 1249.0
       }
     }
   },
@@ -793,19 +809,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T12:00:00+00:00",
+      "dernier_ok": "2026-12-08T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T12:00:00+00:00",
+      "dernier_ok": "2026-12-08T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T12:00:00+00:00",
+      "dernier_ok": "2026-12-08T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
