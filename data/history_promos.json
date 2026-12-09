@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 92.41
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -375,7 +375,7 @@
       },
       "10359791": {
         "nom": "LEGO Marvel Super Heroes 76251 Le casque de Star-Lord",
-        "prix": 125.67
+        "prix": 127.0
       },
       "5906092": {
         "nom": "LEGO Disney 43202 La maison Madrigal",
@@ -496,6 +496,10 @@
       "15238441": {
         "nom": "LEGO Ideas 21360 Willy Wonka et la chocolaterie",
         "prix": 197.42
+      },
+      "5759292": {
+        "nom": "LEGO Harry Potter 76394 Fawkes, le phénix de Dumbledore",
+        "prix": 111.7
       }
     },
     "Top promo électroménager": {
@@ -729,7 +733,7 @@
       },
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
-        "prix": 202.57
+        "prix": 206.62
       },
       "16062406": {
         "nom": "Electrolux EGG75372M",
@@ -845,19 +849,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T10:00:00+00:00",
+      "dernier_ok": "2026-12-09T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T10:00:00+00:00",
+      "dernier_ok": "2026-12-09T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T10:00:00+00:00",
+      "dernier_ok": "2026-12-09T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
