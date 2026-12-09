@@ -463,7 +463,7 @@
       },
       "13200876": {
         "nom": "LEGO Creator 31154 Animaux de la forêt : Renard roux",
-        "prix": 106.87
+        "prix": 112.92
       },
       "11372973": {
         "nom": "LEGO Sonic the Hedgehog 76994 Le défi de la boucle de la Zone Green Hill de Sonic",
@@ -511,7 +511,7 @@
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
-        "prix": 353.25
+        "prix": 187.99
       },
       "4996502": {
         "nom": "LEGO City 60223 Transport de moissonneuse",
@@ -866,6 +866,10 @@
       "3968841": {
         "nom": "DeLonghi AVF57PRO (Crème)",
         "prix": 330.0
+      },
+      "6004804": {
+        "nom": "Bosch PUC611BB5E (Noir)",
+        "prix": 269.0
       }
     }
   },
@@ -873,19 +877,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T20:00:00+00:00",
+      "dernier_ok": "2026-12-09T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T20:00:00+00:00",
+      "dernier_ok": "2026-12-09T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T20:00:00+00:00",
+      "dernier_ok": "2026-12-09T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
