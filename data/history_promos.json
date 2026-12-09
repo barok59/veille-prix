@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.41
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -500,6 +500,14 @@
       "5759292": {
         "nom": "LEGO Harry Potter 76394 Fawkes, le phénix de Dumbledore",
         "prix": 111.7
+      },
+      "5279538": {
+        "nom": "LEGO Ninjago 71720 Le robot de pierre de feu",
+        "prix": 109.0
+      },
+      "12586437": {
+        "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
+        "prix": 65.0
       }
     },
     "Top promo électroménager": {
@@ -842,6 +850,10 @@
       "16640673": {
         "nom": "LG GBBS727CMB (Argent)",
         "prix": 629.96
+      },
+      "16444168": {
+        "nom": "Haier HFR5720EWMG (Gris)",
+        "prix": 759.99
       }
     }
   },
@@ -849,19 +861,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T12:00:00+00:00",
+      "dernier_ok": "2026-12-09T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T12:00:00+00:00",
+      "dernier_ok": "2026-12-09T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T12:00:00+00:00",
+      "dernier_ok": "2026-12-09T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
