@@ -834,6 +834,10 @@
       "16655868": {
         "nom": "Cecotec Bolero Aguazero 2400 (Noir)",
         "prix": 309.0
+      },
+      "16640673": {
+        "nom": "LG GBBS727CMB (Argent)",
+        "prix": 629.96
       }
     }
   },
@@ -841,19 +845,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T09:00:00+00:00",
+      "dernier_ok": "2026-12-09T10:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T09:00:00+00:00",
+      "dernier_ok": "2026-12-09T10:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T09:00:00+00:00",
+      "dernier_ok": "2026-12-09T10:00:00+00:00",
       "libelle": "mode promos"
     }
   }
