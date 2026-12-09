@@ -75,7 +75,7 @@
       },
       "5673478": {
         "nom": "LEGO Ninjago 71737 X-1 Chargeur Ninja",
-        "prix": 84.99
+        "prix": 130.9
       },
       "16042127": {
         "nom": "LEGO Star Wars 75427 Smart Play Duel dans la Salle du Trône et Chasseur A-Wing",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 96.19
+        "prix": 105.61
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -508,6 +508,14 @@
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
         "prix": 65.0
+      },
+      "13309858": {
+        "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
+        "prix": 353.25
+      },
+      "4996502": {
+        "nom": "LEGO City 60223 Transport de moissonneuse",
+        "prix": 92.63
       }
     },
     "Top promo électroménager": {
@@ -854,6 +862,10 @@
       "16444168": {
         "nom": "Haier HFR5720EWMG (Gris)",
         "prix": 759.99
+      },
+      "3968841": {
+        "nom": "DeLonghi AVF57PRO (Crème)",
+        "prix": 330.0
       }
     }
   },
@@ -861,19 +873,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T16:00:00+00:00",
+      "dernier_ok": "2026-12-09T18:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T16:00:00+00:00",
+      "dernier_ok": "2026-12-09T18:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T16:00:00+00:00",
+      "dernier_ok": "2026-12-09T18:00:00+00:00",
       "libelle": "mode promos"
     }
   }
