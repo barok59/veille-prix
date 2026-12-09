@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T14:00:00+00:00",
+      "dernier_ok": "2026-12-09T16:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T14:00:00+00:00",
+      "dernier_ok": "2026-12-09T16:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -75,5 +75,6 @@
   "https://www.dealabs.com/bons-plans/refrigerateur-combine-avec-congelateur-tcl-rf340bwe0-2-portes-340-l-total-no-frost-blanc-via-odr-de-50eur-3479678": "Réfrigérateur combiné avec congélateur TCL RF340BWE0 - 2 portes, 340 L, Total No Frost, Blanc (via ODR de 50€)",
   "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3480495": "Réfrigérateur américain Xiaomi Mijia Side-by-Side 621 L - No Frost, 35 dB, Inverter, Ag⁺ Fresh, connecté Xiaomi Home",
   "https://www.dealabs.com/bons-plans/refrigerateur-combine-whirlpool-206-l-inox-ou-blanc-via-coupon-3481162": "Réfrigérateur Combiné Whirlpool - 206 L, Inox ou Blanc (via coupon)",
-  "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-comfee-cdwmto201d-reservoir-deau-5l-lavage-vapeur-98c-via-coupon-3481885": "Mini Lave-Vaisselle Comfee' CDWMTO201D(W) - Réservoir d'eau 5L, Lavage vapeur 98°C (Via coupon)"
+  "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-comfee-cdwmto201d-reservoir-deau-5l-lavage-vapeur-98c-via-coupon-3481885": "Mini Lave-Vaisselle Comfee' CDWMTO201D(W) - Réservoir d'eau 5L, Lavage vapeur 98°C (Via coupon)",
+  "https://www.dealabs.com/bons-plans/refrigerateur-combine-hisense-rb3k330safc-3482083": "Réfrigérateur Combiné Hisense RB3K330SAFC"
 }
