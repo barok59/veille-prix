@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 92.41
+        "prix": 75.05
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -375,7 +375,7 @@
       },
       "10359791": {
         "nom": "LEGO Marvel Super Heroes 76251 Le casque de Star-Lord",
-        "prix": 119.5
+        "prix": 125.67
       },
       "5906092": {
         "nom": "LEGO Disney 43202 La maison Madrigal",
@@ -475,7 +475,7 @@
       },
       "7280611": {
         "nom": "LEGO City 60389 Garage de personnalisation de voitures",
-        "prix": 99.79
+        "prix": 99.99
       },
       "13552583": {
         "nom": "LEGO Disney 43244 Le palais de glace d'Elsa",
@@ -483,11 +483,19 @@
       },
       "14253419": {
         "nom": "LEGO Star Wars 75409 Jango Fett’s Starship",
-        "prix": 209.99
+        "prix": 289.99
       },
       "10252955": {
         "nom": "LEGO Star Wars 75352 Diorama de la salle du trône de l'empereur",
         "prix": 107.95
+      },
+      "11794697": {
+        "nom": "LEGO Icons 10318 Concorde",
+        "prix": 188.86
+      },
+      "15238441": {
+        "nom": "LEGO Ideas 21360 Willy Wonka et la chocolaterie",
+        "prix": 197.42
       }
     },
     "Top promo électroménager": {
@@ -573,7 +581,7 @@
       },
       "16741305": {
         "nom": "IsEasy LT3-22",
-        "prix": 76.94
+        "prix": 81.21
       },
       "15853158": {
         "nom": "Cecotec Bolero CoolMarket TT Origin 45 (Beige)",
@@ -822,6 +830,10 @@
       "5549507": {
         "nom": "Bosch KIF81PFE0 (Blanc)",
         "prix": 1249.0
+      },
+      "16655868": {
+        "nom": "Cecotec Bolero Aguazero 2400 (Noir)",
+        "prix": 309.0
       }
     }
   },
@@ -829,19 +841,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T22:00:00+00:00",
+      "dernier_ok": "2026-12-09T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T22:00:00+00:00",
+      "dernier_ok": "2026-12-09T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-08T22:00:00+00:00",
+      "dernier_ok": "2026-12-09T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
