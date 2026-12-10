@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T17:00:00+00:00",
+      "dernier_ok": "2026-12-10T18:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T17:00:00+00:00",
+      "dernier_ok": "2026-12-10T18:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -78,5 +78,6 @@
   "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-comfee-cdwmto201d-reservoir-deau-5l-lavage-vapeur-98c-via-coupon-3481885": "Mini Lave-Vaisselle Comfee' CDWMTO201D(W) - Réservoir d'eau 5L, Lavage vapeur 98°C (Via coupon)",
   "https://www.dealabs.com/bons-plans/refrigerateur-combine-hisense-rb3k330safc-3482083": "Réfrigérateur Combiné Hisense RB3K330SAFC",
   "https://www.dealabs.com/bons-plans/refrigerateur-a-boissons-klarstein-luxechill-60-l-3482421?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-a-boissons-klarstein-luxechill-60-l-3482421": "Réfrigérateur à boissons Klarstein LuxeChill - 60L (vendeur tiers)",
-  "https://www.dealabs.com/bons-plans/lave-vaisselle-pose-libre-candy-cf-6b4f0w-3482426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lave-vaisselle-pose-libre-candy-cf-6b4f0w-3482426": "Lave-vaisselle pose libre Candy CF 6B4F0W"
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-pose-libre-candy-cf-6b4f0w-3482426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lave-vaisselle-pose-libre-candy-cf-6b4f0w-3482426": "Lave-vaisselle pose libre Candy CF 6B4F0W",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-compact-6-couverts-6-programmes-comfee-td602e-w-3483107?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lave-vaisselle-compact-6-couverts-6-programmes-comfee-td602e-w-3483107": "Lave-vaisselle compact 6 Couverts, 6 Programmes Comfee' TD602E-W"
 }
