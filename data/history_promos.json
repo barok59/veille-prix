@@ -511,7 +511,7 @@
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
-        "prix": 187.99
+        "prix": 268.39
       },
       "4996502": {
         "nom": "LEGO City 60223 Transport de moissonneuse",
@@ -890,6 +890,10 @@
       "6232729": {
         "nom": "Klarstein Victoria 5 (Blanc)",
         "prix": 260.51
+      },
+      "2828292": {
+        "nom": "Beko HDMC32400TX (Noir)",
+        "prix": 129.99
       }
     }
   },
@@ -897,19 +901,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T12:00:00+00:00",
+      "dernier_ok": "2026-12-10T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T12:00:00+00:00",
+      "dernier_ok": "2026-12-10T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T12:00:00+00:00",
+      "dernier_ok": "2026-12-10T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
