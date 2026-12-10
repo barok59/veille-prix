@@ -303,7 +303,7 @@
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
-        "prix": 99.99
+        "prix": 110.74
       },
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
@@ -901,19 +901,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T14:00:00+00:00",
+      "dernier_ok": "2026-12-10T16:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T14:00:00+00:00",
+      "dernier_ok": "2026-12-10T16:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T14:00:00+00:00",
+      "dernier_ok": "2026-12-10T16:00:00+00:00",
       "libelle": "mode promos"
     }
   }
