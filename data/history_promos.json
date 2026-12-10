@@ -898,6 +898,10 @@
       "2828292": {
         "nom": "Beko HDMC32400TX (Noir)",
         "prix": 129.99
+      },
+      "14108171": {
+        "nom": "Electrolux EIV64453",
+        "prix": 549.99
       }
     }
   },
@@ -905,19 +909,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T20:00:00+00:00",
+      "dernier_ok": "2026-12-10T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T20:00:00+00:00",
+      "dernier_ok": "2026-12-10T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T20:00:00+00:00",
+      "dernier_ok": "2026-12-10T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
