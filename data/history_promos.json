@@ -331,7 +331,7 @@
       },
       "11121031": {
         "nom": "LEGO Harry Potter 76415 La bataille de Poudlard",
-        "prix": 124.21
+        "prix": 149.5
       },
       "17070921": {
         "nom": "LEGO Other 72306 PlayStation",
@@ -532,6 +532,10 @@
       "4996506": {
         "nom": "LEGO Ninjago 70670 Monastère de Spinjitzu",
         "prix": 298.49
+      },
+      "4044710": {
+        "nom": "LEGO City 60139 Centre de commandement mobile",
+        "prix": 101.74
       }
     },
     "Top promo électroménager": {
@@ -901,19 +905,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T16:00:00+00:00",
+      "dernier_ok": "2026-12-10T18:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T16:00:00+00:00",
+      "dernier_ok": "2026-12-10T18:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T16:00:00+00:00",
+      "dernier_ok": "2026-12-10T18:00:00+00:00",
       "libelle": "mode promos"
     }
   }
