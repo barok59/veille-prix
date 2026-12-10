@@ -59,7 +59,7 @@
       },
       "4585410": {
         "nom": "LEGO Friends 41335 La cabane dans les arbres de Mia",
-        "prix": 75.05
+        "prix": 125.86
       },
       "16551981": {
         "nom": "LEGO Ninjago 71872 Strid med ultradraken",
@@ -516,6 +516,18 @@
       "4996502": {
         "nom": "LEGO City 60223 Transport de moissonneuse",
         "prix": 92.63
+      },
+      "16004728": {
+        "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
+        "prix": 553.99
+      },
+      "4834944": {
+        "nom": "LEGO Harry Potter 75956 Match de Quidditch",
+        "prix": 104.99
+      },
+      "14665983": {
+        "nom": "LEGO 21280 Minecraft Calendrier de l'Avent 2025",
+        "prix": 89.9
       }
     },
     "Top promo électroménager": {
@@ -749,7 +761,7 @@
       },
       "21019952": {
         "nom": "Samsung NZ32BG2005FKU2 (Noir)",
-        "prix": 206.62
+        "prix": 210.75
       },
       "16062406": {
         "nom": "Electrolux EGG75372M",
@@ -870,6 +882,10 @@
       "6004804": {
         "nom": "Bosch PUC611BB5E (Noir)",
         "prix": 269.0
+      },
+      "6232729": {
+        "nom": "Klarstein Victoria 5 (Blanc)",
+        "prix": 260.51
       }
     }
   },
@@ -877,19 +893,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T22:00:00+00:00",
+      "dernier_ok": "2026-12-10T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T22:00:00+00:00",
+      "dernier_ok": "2026-12-10T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-09T22:00:00+00:00",
+      "dernier_ok": "2026-12-10T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
