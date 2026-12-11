@@ -560,6 +560,10 @@
       "15633543": {
         "nom": "LEGO Icons 10366 Aquarium tropical",
         "prix": 449.99
+      },
+      "13389783": {
+        "nom": "LEGO Ninjago 71818 Tournament Battle Arena",
+        "prix": 65.0
       }
     },
     "Top promo électroménager": {
@@ -685,7 +689,7 @@
       },
       "3932723": {
         "nom": "Bosch PKN601DP1D (Noir)",
-        "prix": 411.59
+        "prix": 413.94
       },
       "4519229": {
         "nom": "Cata LCI 6021 BK (Noir)",
@@ -937,19 +941,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T10:00:00+00:00",
+      "dernier_ok": "2026-12-11T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T10:00:00+00:00",
+      "dernier_ok": "2026-12-11T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T10:00:00+00:00",
+      "dernier_ok": "2026-12-11T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
