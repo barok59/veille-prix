@@ -303,7 +303,7 @@
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
-        "prix": 110.74
+        "prix": 132.9
       },
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
@@ -523,7 +523,7 @@
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
-        "prix": 104.99
+        "prix": 141.73
       },
       "14665983": {
         "nom": "LEGO 21280 Minecraft Calendrier de l'Avent 2025",
@@ -934,6 +934,18 @@
       "16342632": {
         "nom": "Hisense HV16B",
         "prix": 449.0
+      },
+      "4000743": {
+        "nom": "Siemens EX875LVC1E (Noir)",
+        "prix": 722.68
+      },
+      "15746935": {
+        "nom": "Daewoo BH6VTF27BNM (Noir)",
+        "prix": 109.99
+      },
+      "15794100": {
+        "nom": "Fagor FTI468",
+        "prix": 149.99
       }
     }
   },
@@ -941,19 +953,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T12:00:00+00:00",
+      "dernier_ok": "2026-12-11T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T12:00:00+00:00",
+      "dernier_ok": "2026-12-11T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T12:00:00+00:00",
+      "dernier_ok": "2026-12-11T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
