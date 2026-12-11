@@ -946,6 +946,10 @@
       "15794100": {
         "nom": "Fagor FTI468",
         "prix": 149.99
+      },
+      "4967939": {
+        "nom": "Klarstein Snoopy Eco (Noir)",
+        "prix": 99.99
       }
     }
   },
@@ -953,19 +957,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T16:00:00+00:00",
+      "dernier_ok": "2026-12-11T18:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T16:00:00+00:00",
+      "dernier_ok": "2026-12-11T18:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T16:00:00+00:00",
+      "dernier_ok": "2026-12-11T18:00:00+00:00",
       "libelle": "mode promos"
     }
   }
