@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 105.61
+        "prix": 90.0
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -957,19 +957,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T20:00:00+00:00",
+      "dernier_ok": "2026-12-11T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T20:00:00+00:00",
+      "dernier_ok": "2026-12-11T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T20:00:00+00:00",
+      "dernier_ok": "2026-12-11T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
