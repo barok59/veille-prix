@@ -319,7 +319,7 @@
       },
       "15795182": {
         "nom": "LEGO Icons 10356 Star Trek: U.S.S. Enterprise NCC-1701-D",
-        "prix": 303.99
+        "prix": 379.99
       },
       "7016297": {
         "nom": "LEGO Spider-Man 76230 Figurine de Venom",
@@ -536,6 +536,30 @@
       "4044710": {
         "nom": "LEGO City 60139 Centre de commandement mobile",
         "prix": 101.74
+      },
+      "5376085": {
+        "nom": "LEGO Ninjago 71717 Voyage aux cachots du crâne",
+        "prix": 69.9
+      },
+      "15912874": {
+        "nom": "LEGO Icons 11371 Shopping Street",
+        "prix": 249.99
+      },
+      "7226000": {
+        "nom": "LEGO Icons 10307 Tour Eiffel",
+        "prix": 629.99
+      },
+      "11133158": {
+        "nom": "LEGO Friends 41747 La cuisine communautaire de Heartlake City",
+        "prix": 180.0
+      },
+      "15334894": {
+        "nom": "LEGO Ideas 21361 Gremlins™: Gizmo",
+        "prix": 99.99
+      },
+      "15633543": {
+        "nom": "LEGO Icons 10366 Aquarium tropical",
+        "prix": 449.99
       }
     },
     "Top promo électroménager": {
@@ -909,19 +933,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T22:00:00+00:00",
+      "dernier_ok": "2026-12-11T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T22:00:00+00:00",
+      "dernier_ok": "2026-12-11T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-10T22:00:00+00:00",
+      "dernier_ok": "2026-12-11T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
