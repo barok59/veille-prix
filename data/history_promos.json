@@ -576,6 +576,10 @@
       "14639309": {
         "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
         "prix": 83.99
+      },
+      "11286676": {
+        "nom": "LEGO Marvel 76261 Bataille finale de Spider-Man",
+        "prix": 127.26
       }
     },
     "Top promo électroménager": {
@@ -1001,19 +1005,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T14:00:00+00:00",
+      "dernier_ok": "2026-12-12T16:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T14:00:00+00:00",
+      "dernier_ok": "2026-12-12T16:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T14:00:00+00:00",
+      "dernier_ok": "2026-12-12T16:00:00+00:00",
       "libelle": "mode promos"
     }
   }
