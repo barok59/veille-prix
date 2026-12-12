@@ -23,7 +23,7 @@
       },
       "16561333": {
         "nom": "LEGO Star Wars 75459 Imperial Lambda-Class Shuttle",
-        "prix": 149.99
+        "prix": 133.99
       },
       "16605775": {
         "nom": "LEGO Fortnite 77082 Rave Cave",
@@ -83,7 +83,7 @@
       },
       "13023595": {
         "nom": "LEGO City 60413 Avion de sauvetage incendie",
-        "prix": 90.0
+        "prix": 105.49
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
@@ -303,7 +303,7 @@
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
-        "prix": 132.9
+        "prix": 109.99
       },
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
@@ -507,11 +507,11 @@
       },
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
-        "prix": 65.0
+        "prix": 75.05
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
-        "prix": 268.39
+        "prix": 471.84
       },
       "4996502": {
         "nom": "LEGO City 60223 Transport de moissonneuse",
@@ -531,7 +531,7 @@
       },
       "4996506": {
         "nom": "LEGO Ninjago 70670 Monastère de Spinjitzu",
-        "prix": 298.49
+        "prix": 299.99
       },
       "4044710": {
         "nom": "LEGO City 60139 Centre de commandement mobile",
@@ -539,7 +539,7 @@
       },
       "5376085": {
         "nom": "LEGO Ninjago 71717 Voyage aux cachots du crâne",
-        "prix": 69.9
+        "prix": 89.9
       },
       "15912874": {
         "nom": "LEGO Icons 11371 Shopping Street",
@@ -564,6 +564,14 @@
       "13389783": {
         "nom": "LEGO Ninjago 71818 Tournament Battle Arena",
         "prix": 65.0
+      },
+      "7280594": {
+        "nom": "LEGO City 60388 Camion de tournoi de jeux",
+        "prix": 78.84
+      },
+      "13082374": {
+        "nom": "LEGO Ideas 21346 Arbre généalogique",
+        "prix": 128.9
       }
     },
     "Top promo électroménager": {
@@ -729,7 +737,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 220.0
+        "prix": 223.66
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -950,6 +958,34 @@
       "4967939": {
         "nom": "Klarstein Snoopy Eco (Noir)",
         "prix": 99.99
+      },
+      "14435652": {
+        "nom": "Klarstein MultiChef 4",
+        "prix": 179.99
+      },
+      "14397477": {
+        "nom": "Klarstein MultiChef 5 table de cuisson induction et gaz",
+        "prix": 259.99
+      },
+      "4402757": {
+        "nom": "Arebos AR-HE-GH68 (Inox)",
+        "prix": 126.99
+      },
+      "7274628": {
+        "nom": "Klarstein Victoria 5 Flex (Crème)",
+        "prix": 299.99
+      },
+      "5962151": {
+        "nom": "Klarstein Delicatessa 90 Flex (Blanc)",
+        "prix": 289.99
+      },
+      "24197119": {
+        "nom": "Klarstein Illuminosa Domino (Noir)",
+        "prix": 109.99
+      },
+      "6232733": {
+        "nom": "Klarstein Victoria 2 (Blanc)",
+        "prix": 79.99
       }
     }
   },
@@ -957,19 +993,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T22:00:00+00:00",
+      "dernier_ok": "2026-12-12T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T22:00:00+00:00",
+      "dernier_ok": "2026-12-12T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-11T22:00:00+00:00",
+      "dernier_ok": "2026-12-12T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
