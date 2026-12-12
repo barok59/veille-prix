@@ -183,7 +183,7 @@
       },
       "3464729": {
         "nom": "LEGO DC Comics Super Heroes 76046 Heroes of Justice: Sky High Battle",
-        "prix": 88.99
+        "prix": 122.85
       },
       "4628495": {
         "nom": "LEGO Duplo 10871 Aéroport",
@@ -507,7 +507,7 @@
       },
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
-        "prix": 94.9
+        "prix": 75.05
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
@@ -572,6 +572,10 @@
       "13082374": {
         "nom": "LEGO Ideas 21346 Arbre généalogique",
         "prix": 128.9
+      },
+      "14639309": {
+        "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
+        "prix": 83.99
       }
     },
     "Top promo électroménager": {
@@ -986,6 +990,10 @@
       "6232733": {
         "nom": "Klarstein Victoria 2 (Blanc)",
         "prix": 79.99
+      },
+      "4402756": {
+        "nom": "Arebos AR-HE-GH58 (Inox)",
+        "prix": 92.99
       }
     }
   },
@@ -993,19 +1001,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T12:00:00+00:00",
+      "dernier_ok": "2026-12-12T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T12:00:00+00:00",
+      "dernier_ok": "2026-12-12T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T12:00:00+00:00",
+      "dernier_ok": "2026-12-12T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
