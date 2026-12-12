@@ -91,7 +91,7 @@
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
-        "prix": 89.97
+        "prix": 105.18
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
@@ -175,7 +175,7 @@
       },
       "4461348": {
         "nom": "LEGO Star Wars 75192 Millennium Falcon",
-        "prix": 700.97
+        "prix": 594.99
       },
       "14639377": {
         "nom": "LEGO City 60470 Le train polaire express arctique des explorateurs",
@@ -507,7 +507,7 @@
       },
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
-        "prix": 75.05
+        "prix": 94.9
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
@@ -993,19 +993,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T10:00:00+00:00",
+      "dernier_ok": "2026-12-12T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T10:00:00+00:00",
+      "dernier_ok": "2026-12-12T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T10:00:00+00:00",
+      "dernier_ok": "2026-12-12T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
