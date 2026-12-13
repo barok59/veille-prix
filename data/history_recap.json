@@ -1,18 +1,18 @@
 {
   "snapshot": {
     "hotte-elica": 587.0,
-    "four-electrolux-pyro": 583.17,
-    "four-electrolux-vapeur": 1267.04,
-    "plaque-siemens": 680.05,
+    "four-electrolux-pyro": 580.15,
+    "four-electrolux-vapeur": 689.39,
+    "plaque-siemens": 809.86,
     "lave-vaisselle-bosch": 599.0,
-    "frigo-bosch": 609.0,
-    "frigo-beko": 542.87
+    "frigo-bosch": 610.0,
+    "frigo-beko": 531.4
   },
   "_sante": {
     "mode:recap": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-06T08:00:00+00:00",
+      "dernier_ok": "2026-12-13T09:00:00+00:00",
       "libelle": "mode recap"
     }
   }
