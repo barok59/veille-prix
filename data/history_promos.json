@@ -580,6 +580,22 @@
       "11286676": {
         "nom": "LEGO Marvel 76261 Bataille finale de Spider-Man",
         "prix": 127.26
+      },
+      "13309892": {
+        "nom": "LEGO Disney 43245 La maison magique des Madrigal",
+        "prix": 168.64
+      },
+      "7280623": {
+        "nom": "LEGO Minecraft 21241 Le chalet des abeilles",
+        "prix": 68.29
+      },
+      "5673461": {
+        "nom": "LEGO Creator 31118 Surfer Beach House",
+        "prix": 83.25
+      },
+      "5946880": {
+        "nom": "LEGO Marvel 10784 Le QG de Spider-Man",
+        "prix": 99.04
       }
     },
     "Top promo électroménager": {
@@ -1005,19 +1021,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T22:00:00+00:00",
+      "dernier_ok": "2026-12-13T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T22:00:00+00:00",
+      "dernier_ok": "2026-12-13T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-12T22:00:00+00:00",
+      "dernier_ok": "2026-12-13T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
