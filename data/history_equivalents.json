@@ -87,11 +87,11 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 532.48
+        "prix": 525.5
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 530.88
+        "prix": 530.86
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -227,7 +227,7 @@
       },
       "12415166": {
         "nom": "Siemens CS736G1B1",
-        "prix": 1469.0
+        "prix": 1184.87
       },
       "5798359": {
         "nom": "SMEG SOP6302TX (Inox)",
@@ -341,7 +341,7 @@
       },
       "12498223": {
         "nom": "Bosch SMS2HTW02E Vit",
-        "prix": 419.99
+        "prix": 436.28
       },
       "16655864": {
         "nom": "Cecotec Bolero Aguazero 6500",
@@ -631,7 +631,7 @@
       },
       "16306680": {
         "nom": "Bosch DWB93BC30 (Noir)",
-        "prix": 302.81
+        "prix": 305.2
       },
       "5019971": {
         "nom": "Klarstein Aurora Eco 90cm (Noir)",
@@ -647,7 +647,7 @@
       },
       "4888514": {
         "nom": "Whirlpool WHBS 94 F LM X (Inox)",
-        "prix": 299.0
+        "prix": 299.99
       },
       "5447300": {
         "nom": "Roblin Ikos 900 (Noir)",
@@ -997,7 +997,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 532.48
+        "prix": 525.5
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1287,7 +1287,7 @@
       },
       "5272008": {
         "nom": "Electrolux KIS82449 (Noir)",
-        "prix": 658.88
+        "prix": 720.65
       },
       "3759862": {
         "nom": "Neff T59PT60X0 (Noir)",
@@ -1295,7 +1295,7 @@
       },
       "3708412": {
         "nom": "Siemens EX875LYC1E (Noir)",
-        "prix": 809.86
+        "prix": 809.89
       },
       "16713782": {
         "nom": "Neff T58STF1L0 (Black)",
@@ -1351,7 +1351,7 @@
       },
       "9276318": {
         "nom": "Electrolux EIV84550 (Noir)",
-        "prix": 858.42
+        "prix": 858.54
       },
       "4485981": {
         "nom": "Siemens EX875LYV1E (Noir)",
@@ -1467,7 +1467,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 859.27
+        "prix": 866.15
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1569,7 +1569,7 @@
       },
       "16541953": {
         "nom": "Bosch KSN36VLDG",
-        "prix": 704.13
+        "prix": 710.28
       },
       "7580311": {
         "nom": "Gorenje R619EAXL6 (Gris)",
@@ -1749,43 +1749,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T13:00:00+00:00",
+      "dernier_ok": "2026-12-13T19:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
