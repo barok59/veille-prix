@@ -27,7 +27,7 @@
       },
       "16713199": {
         "nom": "LG WS5D7230S (Acier inoxydable)",
-        "prix": 469.39
+        "prix": 469.98
       },
       "5218020": {
         "nom": "Electrolux EOD5H40X (Inox)",
@@ -195,7 +195,7 @@
       },
       "3696623": {
         "nom": "Whirlpool AKZM 8480/NB (Noir)",
-        "prix": 805.41
+        "prix": 738.64
       },
       "12133569": {
         "nom": "Neff N 70 B24CR71N0 (Noir)",
@@ -569,7 +569,7 @@
       },
       "5978920": {
         "nom": "Beko BDFN26640XC Vit",
-        "prix": 649.0
+        "prix": 639.0
       },
       "16655866": {
         "nom": "Teka DFS76850 (Argent)",
@@ -585,7 +585,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 658.27
+        "prix": 660.33
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -879,7 +879,7 @@
       },
       "4986662": {
         "nom": "vidaXL 50662 (Inox)",
-        "prix": 293.94
+        "prix": 294.06
       },
       "5143758": {
         "nom": "SMEG KATE900EX (Inox)",
@@ -1179,7 +1179,7 @@
       },
       "15114721": {
         "nom": "Electrolux EIS82453 (Noir)",
-        "prix": 790.08
+        "prix": 797.83
       },
       "3430527": {
         "nom": "Airlux ATI83BK (Noir)",
@@ -1227,7 +1227,7 @@
       },
       "16223127": {
         "nom": "Electrolux CIL83441 (Noir)",
-        "prix": 631.66
+        "prix": 646.42
       },
       "16901949": {
         "nom": "Electrolux EIV85453 (Noir)",
@@ -1251,7 +1251,7 @@
       },
       "5876515": {
         "nom": "Electrolux EIV85443 (Noir)",
-        "prix": 645.64
+        "prix": 644.46
       },
       "13343725": {
         "nom": "Siemens EX877HVC1E (Noir)",
@@ -1275,7 +1275,7 @@
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
-        "prix": 684.7
+        "prix": 743.76
       },
       "4080183": {
         "nom": "Siemens EX845LVC1E (Inox)",
@@ -1467,7 +1467,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 839.27
+        "prix": 859.27
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1569,7 +1569,7 @@
       },
       "16541953": {
         "nom": "Bosch KSN36VLDG",
-        "prix": 698.62
+        "prix": 704.13
       },
       "7580311": {
         "nom": "Gorenje R619EAXL6 (Gris)",
@@ -1749,43 +1749,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T09:00:00+00:00",
+      "dernier_ok": "2026-12-13T13:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
