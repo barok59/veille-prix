@@ -587,7 +587,7 @@
       },
       "7280623": {
         "nom": "LEGO Minecraft 21241 Le chalet des abeilles",
-        "prix": 68.29
+        "prix": 49.99
       },
       "5673461": {
         "nom": "LEGO Creator 31118 Surfer Beach House",
@@ -595,7 +595,7 @@
       },
       "5946880": {
         "nom": "LEGO Marvel 10784 Le QG de Spider-Man",
-        "prix": 99.04
+        "prix": 99.53
       }
     },
     "Top promo électroménager": {
@@ -1021,19 +1021,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T10:00:00+00:00",
+      "dernier_ok": "2026-12-13T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T10:00:00+00:00",
+      "dernier_ok": "2026-12-13T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-13T10:00:00+00:00",
+      "dernier_ok": "2026-12-13T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
