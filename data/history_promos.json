@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 99.9
+        "prix": 85.0
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -99,7 +99,7 @@
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
-        "prix": 105.9
+        "prix": 95.0
       },
       "7280592": {
         "nom": "LEGO Duplo 10990 Chantier de construction",
@@ -507,7 +507,7 @@
       },
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
-        "prix": 94.9
+        "prix": 70.0
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
@@ -599,7 +599,7 @@
       },
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
-        "prix": 58.19
+        "prix": 72.0
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
@@ -1041,19 +1041,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T20:00:00+00:00",
+      "dernier_ok": "2026-12-14T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T20:00:00+00:00",
+      "dernier_ok": "2026-12-14T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T20:00:00+00:00",
+      "dernier_ok": "2026-12-14T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
