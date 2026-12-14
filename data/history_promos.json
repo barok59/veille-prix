@@ -591,7 +591,7 @@
       },
       "5673461": {
         "nom": "LEGO Creator 31118 Surfer Beach House",
-        "prix": 83.25
+        "prix": 90.98
       },
       "5946880": {
         "nom": "LEGO Marvel 10784 Le QG de Spider-Man",
@@ -604,6 +604,10 @@
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
         "prix": 90.99
+      },
+      "5784559": {
+        "nom": "LEGO Marvel Super Heroes 76178 Daily Bugle",
+        "prix": 545.99
       }
     },
     "Top promo électroménager": {
@@ -1037,19 +1041,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T16:00:00+00:00",
+      "dernier_ok": "2026-12-14T18:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T16:00:00+00:00",
+      "dernier_ok": "2026-12-14T18:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T16:00:00+00:00",
+      "dernier_ok": "2026-12-14T18:00:00+00:00",
       "libelle": "mode promos"
     }
   }
