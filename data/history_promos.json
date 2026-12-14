@@ -95,7 +95,7 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 94.13
+        "prix": 97.49
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
@@ -499,7 +499,7 @@
       },
       "5759292": {
         "nom": "LEGO Harry Potter 76394 Fawkes, le phénix de Dumbledore",
-        "prix": 111.7
+        "prix": 114.92
       },
       "5279538": {
         "nom": "LEGO Ninjago 71720 Le robot de pierre de feu",
@@ -1026,6 +1026,10 @@
       "16525041": {
         "nom": "Bosch SPS2HMI02E",
         "prix": 462.33
+      },
+      "16520663": {
+        "nom": "Beko LVV1347W (Blanc)",
+        "prix": 289.99
       }
     }
   },
@@ -1033,19 +1037,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T12:00:00+00:00",
+      "dernier_ok": "2026-12-14T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T12:00:00+00:00",
+      "dernier_ok": "2026-12-14T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T12:00:00+00:00",
+      "dernier_ok": "2026-12-14T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
