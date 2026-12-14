@@ -7,7 +7,7 @@
       },
       "4596850": {
         "nom": "Candy FCC604GH (Noir)",
-        "prix": 290.17
+        "prix": 289.74
       },
       "3038092": {
         "nom": "Gorenje BOP637E11X (Inox)",
@@ -87,11 +87,11 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 525.5
+        "prix": 527.21
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 530.88
+        "prix": 514.15
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -647,7 +647,7 @@
       },
       "4888514": {
         "nom": "Whirlpool WHBS 94 F LM X (Inox)",
-        "prix": 299.99
+        "prix": 299.0
       },
       "5447300": {
         "nom": "Roblin Ikos 900 (Noir)",
@@ -783,7 +783,7 @@
       },
       "3785722": {
         "nom": "Falmec Flipper 85cm Murale (Noir)",
-        "prix": 799.99
+        "prix": 727.98
       },
       "2708893": {
         "nom": "Elica Sweet 85cm (Gris)",
@@ -997,7 +997,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 525.5
+        "prix": 527.21
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1139,7 +1139,7 @@
       },
       "5876382": {
         "nom": "Electrolux LIL83443 (Noir)",
-        "prix": 541.33
+        "prix": 512.77
       },
       "16104331": {
         "nom": "Electrolux LIL83441 (Noir)",
@@ -1259,7 +1259,7 @@
       },
       "13115384": {
         "nom": "Bosch PVS831HB1E (Noir)",
-        "prix": 721.0
+        "prix": 715.25
       },
       "3892831": {
         "nom": "Novy 1754 Confort Induction (Noir)",
@@ -1271,7 +1271,7 @@
       },
       "15851263": {
         "nom": "Bosch PVW81CHB1E (Noir)",
-        "prix": 806.6
+        "prix": 799.05
       },
       "16104373": {
         "nom": "DeLonghi PIN95 (Noir)",
@@ -1443,7 +1443,7 @@
       },
       "15597264": {
         "nom": "Bosch PVW831HB1E (Noir)",
-        "prix": 995.9
+        "prix": 1006.29
       },
       "14552506": {
         "nom": "Electrolux EIS87453IZ (Svart)",
@@ -1491,7 +1491,7 @@
       },
       "5132052": {
         "nom": "Electrolux EIP8146 (Noir)",
-        "prix": 1051.68
+        "prix": 1022.71
       },
       "3292160": {
         "nom": "Siemens EH845SP17E (Noir)",
@@ -1517,7 +1517,7 @@
       },
       "15793664": {
         "nom": "Hisense RL3K370SAIE (Gris)",
-        "prix": 563.59
+        "prix": 568.04
       },
       "16707446": {
         "nom": "Bomann VS7372 (Acier inoxydable)",
@@ -1621,7 +1621,7 @@
       },
       "16707367": {
         "nom": "Haier HDPW5618CNPK (Argent)",
-        "prix": 1009.49
+        "prix": 917.72
       },
       "5887057": {
         "nom": "LG GLM71MCCSD (Noir)",
@@ -1633,7 +1633,7 @@
       },
       "16711034": {
         "nom": "Bosch KSN36AICM Serie 6 (Argent)",
-        "prix": 951.16
+        "prix": 973.59
       },
       "16509355": {
         "nom": "Samsung RR39C76K3AP (Blanc)",
@@ -1753,43 +1753,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T14:00:00+00:00",
+      "dernier_ok": "2026-12-14T19:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
