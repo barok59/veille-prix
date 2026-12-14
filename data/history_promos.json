@@ -87,7 +87,7 @@
       },
       "5946042": {
         "nom": "LEGO Technic 42138 Ford Mustang Shelby GT500",
-        "prix": 89.9
+        "prix": 99.9
       },
       "6239506": {
         "nom": "LEGO Harry Potter 76401 Cour de Poudlard : Le sauvetage de Sirius",
@@ -175,7 +175,7 @@
       },
       "4461348": {
         "nom": "LEGO Star Wars 75192 Millennium Falcon",
-        "prix": 594.99
+        "prix": 898.3
       },
       "14639377": {
         "nom": "LEGO City 60470 Le train polaire express arctique des explorateurs",
@@ -507,7 +507,7 @@
       },
       "12586437": {
         "nom": "LEGO Jurassic World 76963 Centre de sauvetage des bébés dinosaures",
-        "prix": 75.05
+        "prix": 94.9
       },
       "13309858": {
         "nom": "LEGO Harry Potter 76435 Le château de Poudlard : La Grande Salle",
@@ -600,6 +600,10 @@
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
         "prix": 58.19
+      },
+      "14639322": {
+        "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
+        "prix": 90.99
       }
     },
     "Top promo électroménager": {
@@ -725,7 +729,7 @@
       },
       "3932723": {
         "nom": "Bosch PKN601DP1D (Noir)",
-        "prix": 413.97
+        "prix": 413.98
       },
       "4519229": {
         "nom": "Cata LCI 6021 BK (Noir)",
@@ -1029,19 +1033,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T09:00:00+00:00",
+      "dernier_ok": "2026-12-14T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T09:00:00+00:00",
+      "dernier_ok": "2026-12-14T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T09:00:00+00:00",
+      "dernier_ok": "2026-12-14T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
