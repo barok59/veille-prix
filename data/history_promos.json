@@ -95,11 +95,11 @@
       },
       "11671413": {
         "nom": "LEGO Art 31210 Art moderne",
-        "prix": 97.49
+        "prix": 49.99
       },
       "13278493": {
         "nom": "LEGO Ninjago 71812 Le robot d'escalade ninja de Kai",
-        "prix": 95.0
+        "prix": 69.99
       },
       "7280592": {
         "nom": "LEGO Duplo 10990 Chantier de construction",
@@ -331,7 +331,7 @@
       },
       "11121031": {
         "nom": "LEGO Harry Potter 76415 La bataille de Poudlard",
-        "prix": 149.5
+        "prix": 123.0
       },
       "17070921": {
         "nom": "LEGO Other 72306 PlayStation",
@@ -1046,6 +1046,10 @@
       "16520663": {
         "nom": "Beko LVV1347W (Blanc)",
         "prix": 289.99
+      },
+      "15111261": {
+        "nom": "Electrolux EIT60433CT (Black)",
+        "prix": 403.53
       }
     }
   },
@@ -1053,19 +1057,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T10:00:00+00:00",
+      "dernier_ok": "2026-12-15T12:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T10:00:00+00:00",
+      "dernier_ok": "2026-12-15T12:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T10:00:00+00:00",
+      "dernier_ok": "2026-12-15T12:00:00+00:00",
       "libelle": "mode promos"
     }
   }
