@@ -135,7 +135,7 @@
       },
       "6239478": {
         "nom": "LEGO Minecraft 21186 Le château de glace",
-        "prix": 84.99
+        "prix": 99.99
       },
       "5231833": {
         "nom": "LEGO Minecraft 21160 L'attaque du villageois",
@@ -587,7 +587,7 @@
       },
       "7280623": {
         "nom": "LEGO Minecraft 21241 Le chalet des abeilles",
-        "prix": 57.08
+        "prix": 68.99
       },
       "5673461": {
         "nom": "LEGO Creator 31118 Surfer Beach House",
@@ -599,7 +599,7 @@
       },
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
-        "prix": 72.0
+        "prix": 58.19
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
@@ -608,6 +608,18 @@
       "5784559": {
         "nom": "LEGO Marvel Super Heroes 76178 Daily Bugle",
         "prix": 545.99
+      },
+      "14361077": {
+        "nom": "LEGO City 60449 La poursuite en voiture de police tout-terrain",
+        "prix": 78.44
+      },
+      "5946922": {
+        "nom": "LEGO Friends 41703 La cabane de l'amitié",
+        "prix": 179.9
+      },
+      "4073126": {
+        "nom": "LEGO Technic 42065 RC sur chenilles",
+        "prix": 165.9
       }
     },
     "Top promo électroménager": {
@@ -1041,19 +1053,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T22:00:00+00:00",
+      "dernier_ok": "2026-12-15T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T22:00:00+00:00",
+      "dernier_ok": "2026-12-15T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-14T22:00:00+00:00",
+      "dernier_ok": "2026-12-15T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
