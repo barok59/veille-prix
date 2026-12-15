@@ -323,7 +323,7 @@
       },
       "7016297": {
         "nom": "LEGO Spider-Man 76230 Figurine de Venom",
-        "prix": 94.55
+        "prix": 97.06
       },
       "5254737": {
         "nom": "LEGO City 60244 Transport d'hélicoptère de police",
@@ -1057,19 +1057,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T14:00:00+00:00",
+      "dernier_ok": "2026-12-15T16:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T14:00:00+00:00",
+      "dernier_ok": "2026-12-15T16:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T14:00:00+00:00",
+      "dernier_ok": "2026-12-15T16:00:00+00:00",
       "libelle": "mode promos"
     }
   }
