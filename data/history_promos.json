@@ -620,6 +620,10 @@
       "4073126": {
         "nom": "LEGO Technic 42065 RC sur chenilles",
         "prix": 165.9
+      },
+      "5250819": {
+        "nom": "LEGO Friends 41395 Le bus de l'amitié",
+        "prix": 126.38
       }
     },
     "Top promo électroménager": {
@@ -1057,19 +1061,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T18:00:00+00:00",
+      "dernier_ok": "2026-12-15T20:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T18:00:00+00:00",
+      "dernier_ok": "2026-12-15T20:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T18:00:00+00:00",
+      "dernier_ok": "2026-12-15T20:00:00+00:00",
       "libelle": "mode promos"
     }
   }
