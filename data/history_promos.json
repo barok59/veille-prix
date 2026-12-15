@@ -599,7 +599,7 @@
       },
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
-        "prix": 58.19
+        "prix": 72.0
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
@@ -1061,19 +1061,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T20:00:00+00:00",
+      "dernier_ok": "2026-12-15T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T20:00:00+00:00",
+      "dernier_ok": "2026-12-15T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T20:00:00+00:00",
+      "dernier_ok": "2026-12-15T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
