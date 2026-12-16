@@ -303,7 +303,7 @@
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
-        "prix": 109.99
+        "prix": 94.2
       },
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
@@ -587,7 +587,7 @@
       },
       "7280623": {
         "nom": "LEGO Minecraft 21241 Le chalet des abeilles",
-        "prix": 68.99
+        "prix": 92.26
       },
       "5673461": {
         "nom": "LEGO Creator 31118 Surfer Beach House",
@@ -599,7 +599,7 @@
       },
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
-        "prix": 72.0
+        "prix": 58.19
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
@@ -611,7 +611,7 @@
       },
       "14361077": {
         "nom": "LEGO City 60449 La poursuite en voiture de police tout-terrain",
-        "prix": 78.44
+        "prix": 66.76
       },
       "5946922": {
         "nom": "LEGO Friends 41703 La cabane de l'amitié",
@@ -1021,7 +1021,7 @@
       },
       "4402757": {
         "nom": "Arebos AR-HE-GH68 (Inox)",
-        "prix": 126.99
+        "prix": 149.0
       },
       "7274628": {
         "nom": "Klarstein Victoria 5 Flex (Crème)",
@@ -1041,7 +1041,7 @@
       },
       "4402756": {
         "nom": "Arebos AR-HE-GH58 (Inox)",
-        "prix": 92.99
+        "prix": 109.0
       },
       "16525041": {
         "nom": "Bosch SPS2HMI02E",
@@ -1053,7 +1053,7 @@
       },
       "15111261": {
         "nom": "Electrolux EIT60433CT (Black)",
-        "prix": 403.53
+        "prix": 404.86
       }
     }
   },
@@ -1061,19 +1061,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T22:00:00+00:00",
+      "dernier_ok": "2026-12-16T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T22:00:00+00:00",
+      "dernier_ok": "2026-12-16T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-15T22:00:00+00:00",
+      "dernier_ok": "2026-12-16T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
