@@ -451,7 +451,7 @@
       },
       "3431242": {
         "nom": "LEGO Star Wars 75135 L'intercepteur Jedi d'Obi-Wan",
-        "prix": 99.9
+        "prix": 89.9
       },
       "844624": {
         "nom": "LEGO Creator 10214 Tower Bridge",
@@ -623,7 +623,7 @@
       },
       "5250819": {
         "nom": "LEGO Friends 41395 Le bus de l'amitié",
-        "prix": 126.38
+        "prix": 185.99
       },
       "5874465": {
         "nom": "LEGO Creator Expert 10294 Titanic",
@@ -997,7 +997,7 @@
       },
       "6232729": {
         "nom": "Klarstein Victoria 5 (Blanc)",
-        "prix": 260.51
+        "prix": 319.84
       },
       "2828292": {
         "nom": "Beko HDMC32400TX (Noir)",
@@ -1069,7 +1069,7 @@
       },
       "15111261": {
         "nom": "Electrolux EIT60433CT (Black)",
-        "prix": 404.86
+        "prix": 406.35
       },
       "19686456": {
         "nom": "Cecotec Bolero MiniCooling (Bleu)",
@@ -1089,19 +1089,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T19:00:00+00:00",
+      "dernier_ok": "2026-12-16T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T19:00:00+00:00",
+      "dernier_ok": "2026-12-16T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T19:00:00+00:00",
+      "dernier_ok": "2026-12-16T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
