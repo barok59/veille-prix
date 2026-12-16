@@ -599,7 +599,7 @@
       },
       "13309917": {
         "nom": "LEGO City 60425 Jungle Explorer Water Plane",
-        "prix": 58.19
+        "prix": 76.25
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
@@ -1070,6 +1070,10 @@
       "15111261": {
         "nom": "Electrolux EIT60433CT (Black)",
         "prix": 404.86
+      },
+      "19686456": {
+        "nom": "Cecotec Bolero MiniCooling (Bleu)",
+        "prix": 89.9
       }
     }
   },
@@ -1077,19 +1081,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T15:00:00+00:00",
+      "dernier_ok": "2026-12-16T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T15:00:00+00:00",
+      "dernier_ok": "2026-12-16T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T15:00:00+00:00",
+      "dernier_ok": "2026-12-16T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
