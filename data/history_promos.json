@@ -439,7 +439,7 @@
       },
       "5135326": {
         "nom": "LEGO Friends 41380 Le centre de sauvetage du phare",
-        "prix": 84.29
+        "prix": 144.37
       },
       "14924162": {
         "nom": "LEGO Star Wars 75428 Battle Droid™ avec STAP",
@@ -1074,6 +1074,14 @@
       "19686456": {
         "nom": "Cecotec Bolero MiniCooling (Bleu)",
         "prix": 89.9
+      },
+      "4002236": {
+        "nom": "Klarstein Frosty (Noir)",
+        "prix": 124.99
+      },
+      "9282923": {
+        "nom": "SMEG SE484EMTD (Noir)",
+        "prix": 499.99
       }
     }
   },
@@ -1081,19 +1089,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T17:00:00+00:00",
+      "dernier_ok": "2026-12-16T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T17:00:00+00:00",
+      "dernier_ok": "2026-12-16T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T17:00:00+00:00",
+      "dernier_ok": "2026-12-16T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
