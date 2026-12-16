@@ -624,6 +624,22 @@
       "5250819": {
         "nom": "LEGO Friends 41395 Le bus de l'amitié",
         "prix": 126.38
+      },
+      "5874465": {
+        "nom": "LEGO Creator Expert 10294 Titanic",
+        "prix": 679.99
+      },
+      "16561327": {
+        "nom": "LEGO Harry Potter 76478 Nook de livre : Bureau de Dumbledore",
+        "prix": 119.99
+      },
+      "10526820": {
+        "nom": "LEGO Friends 41757 Jardin botanique",
+        "prix": 138.9
+      },
+      "16161670": {
+        "nom": "LEGO Other 40955 Maersk Dual-Fuel Container Vessel",
+        "prix": 149.99
       }
     },
     "Top promo électroménager": {
@@ -1061,19 +1077,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T08:00:00+00:00",
+      "dernier_ok": "2026-12-16T09:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T08:00:00+00:00",
+      "dernier_ok": "2026-12-16T09:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T08:00:00+00:00",
+      "dernier_ok": "2026-12-16T09:00:00+00:00",
       "libelle": "mode promos"
     }
   }
