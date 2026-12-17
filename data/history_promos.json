@@ -701,7 +701,7 @@
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
-        "prix": 85.49
+        "prix": 116.58
       },
       "16500531": {
         "nom": "Bosch SMV6ECX23E",
@@ -1097,19 +1097,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T19:00:00+00:00",
+      "dernier_ok": "2026-12-17T21:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T19:00:00+00:00",
+      "dernier_ok": "2026-12-17T21:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T19:00:00+00:00",
+      "dernier_ok": "2026-12-17T21:00:00+00:00",
       "libelle": "mode promos"
     }
   }
