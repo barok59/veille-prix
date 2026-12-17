@@ -1086,6 +1086,10 @@
       "9282923": {
         "nom": "SMEG SE484EMTD (Noir)",
         "prix": 549.0
+      },
+      "4817047": {
+        "nom": "Electrolux KGS7536SX (Inox)",
+        "prix": 269.99
       }
     }
   },
@@ -1093,19 +1097,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T14:00:00+00:00",
+      "dernier_ok": "2026-12-17T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T14:00:00+00:00",
+      "dernier_ok": "2026-12-17T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T14:00:00+00:00",
+      "dernier_ok": "2026-12-17T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
