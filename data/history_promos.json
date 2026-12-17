@@ -231,7 +231,7 @@
       },
       "12950530": {
         "nom": "LEGO Harry Potter 76426 Le hangar à bateaux du château de Poudlard",
-        "prix": 112.35
+        "prix": 100.32
       },
       "12992507": {
         "nom": "LEGO Marvel 76285 Le masque de Spider-Man",
@@ -640,6 +640,10 @@
       "16161670": {
         "nom": "LEGO Other 40955 Maersk Dual-Fuel Container Vessel",
         "prix": 149.99
+      },
+      "13390412": {
+        "nom": "LEGO Friends 42631 Cabane dans les arbres du camp d'aventure",
+        "prix": 187.01
       }
     },
     "Top promo électroménager": {
@@ -1089,19 +1093,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T21:00:00+00:00",
+      "dernier_ok": "2026-12-17T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T21:00:00+00:00",
+      "dernier_ok": "2026-12-17T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-16T21:00:00+00:00",
+      "dernier_ok": "2026-12-17T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
