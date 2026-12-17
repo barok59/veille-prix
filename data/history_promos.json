@@ -51,7 +51,7 @@
       },
       "16161671": {
         "nom": "LEGO Icons 11389 Project Hail Mary",
-        "prix": 91.99
+        "prix": 109.99
       },
       "5784527": {
         "nom": "LEGO Creator 31119 Grande Roue",
@@ -303,7 +303,7 @@
       },
       "6654327": {
         "nom": "LEGO Minecraft 21190 Le village abandonné",
-        "prix": 94.2
+        "prix": 148.99
       },
       "13309327": {
         "nom": "LEGO Ninjago 71822 Le dragon de la source du mouvement",
@@ -451,7 +451,7 @@
       },
       "3431242": {
         "nom": "LEGO Star Wars 75135 L'intercepteur Jedi d'Obi-Wan",
-        "prix": 89.9
+        "prix": 134.99
       },
       "844624": {
         "nom": "LEGO Creator 10214 Tower Bridge",
@@ -519,7 +519,7 @@
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 553.99
+        "prix": 649.99
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -551,7 +551,7 @@
       },
       "11133158": {
         "nom": "LEGO Friends 41747 La cuisine communautaire de Heartlake City",
-        "prix": 180.0
+        "prix": 219.49
       },
       "15334894": {
         "nom": "LEGO Ideas 21361 Gremlins™: Gizmo",
@@ -643,7 +643,7 @@
       },
       "13390412": {
         "nom": "LEGO Friends 42631 Cabane dans les arbres du camp d'aventure",
-        "prix": 187.01
+        "prix": 372.95
       }
     },
     "Top promo électroménager": {
@@ -997,7 +997,7 @@
       },
       "6004804": {
         "nom": "Bosch PUC611BB5E (Noir)",
-        "prix": 269.0
+        "prix": 311.85
       },
       "6232729": {
         "nom": "Klarstein Victoria 5 (Blanc)",
@@ -1033,7 +1033,7 @@
       },
       "14435652": {
         "nom": "Klarstein MultiChef 4",
-        "prix": 179.99
+        "prix": 238.8
       },
       "14397477": {
         "nom": "Klarstein MultiChef 5 table de cuisson induction et gaz",
@@ -1073,11 +1073,11 @@
       },
       "15111261": {
         "nom": "Electrolux EIT60433CT (Black)",
-        "prix": 406.35
+        "prix": 418.09
       },
       "19686456": {
         "nom": "Cecotec Bolero MiniCooling (Bleu)",
-        "prix": 89.9
+        "prix": 124.56
       },
       "4002236": {
         "nom": "Klarstein Frosty (Noir)",
@@ -1097,19 +1097,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T17:00:00+00:00",
+      "dernier_ok": "2026-12-17T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T17:00:00+00:00",
+      "dernier_ok": "2026-12-17T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T17:00:00+00:00",
+      "dernier_ok": "2026-12-17T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
