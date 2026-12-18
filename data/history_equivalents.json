@@ -87,11 +87,11 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 534.82
+        "prix": 551.24
       },
       "4481031": {
         "nom": "Whirlpool OAKZ9 7961/SP/IX (Inox)",
-        "prix": 514.15
+        "prix": 530.88
       },
       "4914644": {
         "nom": "Whirlpool W7 OM4 4S1 PBL (Noir)",
@@ -167,7 +167,7 @@
       },
       "4091658": {
         "nom": "Airlux AFP212BK (Noir)",
-        "prix": 669.0
+        "prix": 665.33
       },
       "5396277": {
         "nom": "SMEG SFP6301TVX (Inox)",
@@ -267,7 +267,7 @@
       },
       "3708537": {
         "nom": "Siemens HB674GBS1 (Inox)",
-        "prix": 1547.2
+        "prix": 1563.1
       },
       "2415300": {
         "nom": "SMEG SFP805PO (Crème)",
@@ -320,6 +320,10 @@
       "4961165": {
         "nom": "AEG BPE556320M (Inox)",
         "prix": 149.0
+      },
+      "5243807": {
+        "nom": "Miele H 7464 BP IN (Inox)",
+        "prix": 2799.0
       }
     },
     "Lave-vaisselle 60 cm": {
@@ -361,7 +365,7 @@
       },
       "11162961": {
         "nom": "Whirlpool W7FHS31S (Inox)",
-        "prix": 453.31
+        "prix": 454.22
       },
       "7136686": {
         "nom": "Brandt DSF14524W Vit",
@@ -509,7 +513,7 @@
       },
       "13519865": {
         "nom": "Bosch SMS4EMW06E Serie 4",
-        "prix": 1321.96
+        "prix": 778.76
       },
       "6981194": {
         "nom": "Bosch SMS6ZCI42E Inox",
@@ -707,7 +711,7 @@
       },
       "5447496": {
         "nom": "Roblin Lotus 900 Sans Moteur (Inox)",
-        "prix": 478.0
+        "prix": 479.0
       },
       "3131402": {
         "nom": "SMEG KSED95XE (Inox)",
@@ -783,7 +787,7 @@
       },
       "3785722": {
         "nom": "Falmec Flipper 85cm Murale (Noir)",
-        "prix": 658.36
+        "prix": 698.99
       },
       "2708893": {
         "nom": "Elica Sweet 85cm (Gris)",
@@ -807,7 +811,7 @@
       },
       "15796325": {
         "nom": "AEG GV77D91ST (Noir)",
-        "prix": 849.99
+        "prix": 899.0
       },
       "3784865": {
         "nom": "Falmec Quasar LED 90cm Murale (Noir)",
@@ -907,7 +911,7 @@
       },
       "4685965": {
         "nom": "Ciarra CBCS9102 (Inox)",
-        "prix": 319.99
+        "prix": 339.99
       },
       "2585956": {
         "nom": "Neff D89DK62N0 (Inox)",
@@ -924,6 +928,10 @@
       "5863379": {
         "nom": "Elica Aplomb 90cm (Noir)",
         "prix": 468.75
+      },
+      "3964914": {
+        "nom": "Teka DG3 ISLA 985 (Inox)",
+        "prix": 741.19
       }
     },
     "Four vapeur 60 cm": {
@@ -997,7 +1005,7 @@
       },
       "9530471": {
         "nom": "Electrolux EOC8P29X (Inox)",
-        "prix": 534.82
+        "prix": 551.24
       },
       "4086823": {
         "nom": "Neff B15FS22N0 (Inox)",
@@ -1179,7 +1187,7 @@
       },
       "15114721": {
         "nom": "Electrolux EIS82453 (Noir)",
-        "prix": 851.83
+        "prix": 897.0
       },
       "3430527": {
         "nom": "Airlux ATI83BK (Noir)",
@@ -1247,7 +1255,7 @@
       },
       "3871164": {
         "nom": "Siemens EX851LYC1F (Noir)",
-        "prix": 749.0
+        "prix": 737.37
       },
       "5876515": {
         "nom": "Electrolux EIV85443 (Noir)",
@@ -1259,7 +1267,7 @@
       },
       "13115384": {
         "nom": "Bosch PVS831HB1E (Noir)",
-        "prix": 726.0
+        "prix": 721.41
       },
       "3892831": {
         "nom": "Novy 1754 Confort Induction (Noir)",
@@ -1467,7 +1475,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 830.82
+        "prix": 847.42
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1557,7 +1565,7 @@
       },
       "16668391": {
         "nom": "Samsung RR70H39FDVEF (Blanc)",
-        "prix": 899.0
+        "prix": 859.99
       },
       "5885722": {
         "nom": "LG GLT71SWCSE (Blanc)",
@@ -1617,11 +1625,11 @@
       },
       "7271807": {
         "nom": "Beko B5RMLNE444HX (Acier inoxydable)",
-        "prix": 1013.71
+        "prix": 1013.07
       },
       "16707367": {
         "nom": "Haier HDPW5618CNPK (Argent)",
-        "prix": 917.72
+        "prix": 1009.49
       },
       "5887057": {
         "nom": "LG GLM71MCCSD (Noir)",
@@ -1746,6 +1754,22 @@
       "23566886": {
         "nom": "Bosch KGN362I1F (Argenté)",
         "prix": 980.41
+      },
+      "16473558": {
+        "nom": "Bomann VS7345",
+        "prix": 743.38
+      },
+      "16615649": {
+        "nom": "Siemens KS36NEWCM",
+        "prix": 849.99
+      },
+      "16615645": {
+        "nom": "Siemens KS36NEICM (Argent)",
+        "prix": 949.99
+      },
+      "5773332": {
+        "nom": "LG GLM71MBCSF (Acier inoxydable)",
+        "prix": 1148.8
       }
     }
   },
@@ -1753,43 +1777,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T08:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
