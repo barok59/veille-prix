@@ -51,7 +51,7 @@
       },
       "16161671": {
         "nom": "LEGO Icons 11389 Project Hail Mary",
-        "prix": 91.99
+        "prix": 101.72
       },
       "5784527": {
         "nom": "LEGO Creator 31119 Grande Roue",
@@ -705,7 +705,7 @@
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
-        "prix": 116.58
+        "prix": 85.49
       },
       "16500531": {
         "nom": "Bosch SMV6ECX23E",
@@ -1105,19 +1105,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T11:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T11:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T11:00:00+00:00",
+      "dernier_ok": "2026-12-18T13:00:00+00:00",
       "libelle": "mode promos"
     }
   }
