@@ -51,7 +51,7 @@
       },
       "16161671": {
         "nom": "LEGO Icons 11389 Project Hail Mary",
-        "prix": 109.99
+        "prix": 91.99
       },
       "5784527": {
         "nom": "LEGO Creator 31119 Grande Roue",
@@ -519,7 +519,7 @@
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 649.99
+        "prix": 553.99
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -644,6 +644,10 @@
       "13390412": {
         "nom": "LEGO Friends 42631 Cabane dans les arbres du camp d'aventure",
         "prix": 372.95
+      },
+      "15417023": {
+        "nom": "LEGO 41843 Décoration de sapin de Noël familial",
+        "prix": 299.99
       }
     },
     "Top promo électroménager": {
@@ -997,7 +1001,7 @@
       },
       "6004804": {
         "nom": "Bosch PUC611BB5E (Noir)",
-        "prix": 311.85
+        "prix": 269.0
       },
       "6232729": {
         "nom": "Klarstein Victoria 5 (Blanc)",
@@ -1090,6 +1094,10 @@
       "4817047": {
         "nom": "Electrolux KGS7536SX (Inox)",
         "prix": 269.99
+      },
+      "5139917": {
+        "nom": "Severin RKS 8833 (Crème)",
+        "prix": 279.0
       }
     }
   },
@@ -1097,19 +1105,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T21:00:00+00:00",
+      "dernier_ok": "2026-12-18T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T21:00:00+00:00",
+      "dernier_ok": "2026-12-18T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-17T21:00:00+00:00",
+      "dernier_ok": "2026-12-18T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
