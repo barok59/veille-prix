@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T07:00:00+00:00",
+      "dernier_ok": "2026-12-18T08:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T07:00:00+00:00",
+      "dernier_ok": "2026-12-18T08:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -85,5 +85,6 @@
   "https://www.dealabs.com/bons-plans/lave-vaisselle-tout-encastrable-whirlpool-wh6itc14b3n6l-6eme-sens-14-couverts-43-db-classe-c-3485223?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lave-vaisselle-tout-encastrable-whirlpool-wh6itc14b3n6l-6eme-sens-14-couverts-43-db-classe-c-3485223": "Lave-vaisselle tout encastrable Whirlpool WH6ITC14B3N6L - 6ème Sens, 14 couverts, 43 dB, Classe C",
   "https://www.dealabs.com/bons-plans/refrigerateur-congelateur-chiq-pose-libre-cid282neibe-282-l-sans-givre-avec-tiroirs-de-congelation-37-db-noir-avec-joyplus-31705eur-3486101?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-congelateur-chiq-pose-libre-cid282neibe-282-l-sans-givre-avec-tiroirs-de-congelation-37-db-noir-avec-joyplus-31705eur-3486101": "Réfrigérateur-congélateur CHiQ pose libre CID282NEIBE 282 L, sans givre avec tiroirs de congélation, 37 dB, noir (JoyPlus : 317,05€)",
   "https://www.dealabs.com/bons-plans/bosch-lave-vaisselle-60-cm-sms8tci04e-3486108?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bosch-lave-vaisselle-60-cm-sms8tci04e-3486108": "Lave vaisselle Bosch SMS8TCI04E - 60 cm",
-  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3486523?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3486523": "Réfrigérateur Américain Xiaomi Mijia Side-by-Side 621L - No Frost, 35dB, Inverter, Ag⁺ Fresh, Connecté Xiaomi Home (Vendeur Tiers)"
+  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3486523?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3486523": "Réfrigérateur Américain Xiaomi Mijia Side-by-Side 621L - No Frost, 35dB, Inverter, Ag⁺ Fresh, Connecté Xiaomi Home (Vendeur Tiers)",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-de-table-comfee-cdwmt0602ewd-eu-6-couverts-7-programmes-sterilisation-90-c-47-db-mode-eco-65-l-blanc-3488597?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lave-vaisselle-de-table-comfee-cdwmt0602ewd-eu-6-couverts-7-programmes-sterilisation-90-c-47-db-mode-eco-65-l-blanc-3488597": "Lave-vaisselle de table Comfee' CDWMT0602EWD-EU - 6 couverts, 7 programmes, stérilisation 90 °C, 47 dB, mode ECO 6.5 L, blanc"
 }
