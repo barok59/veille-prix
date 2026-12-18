@@ -1098,6 +1098,14 @@
       "5139917": {
         "nom": "Severin RKS 8833 (Crème)",
         "prix": 279.0
+      },
+      "15106553": {
+        "nom": "Neff N70 T68FHV4L0 (Black)",
+        "prix": 649.0
+      },
+      "15853125": {
+        "nom": "Continental Edison CEF1D294NFE (Blanc)",
+        "prix": 399.99
       }
     }
   },
@@ -1105,19 +1113,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T13:00:00+00:00",
+      "dernier_ok": "2026-12-18T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T13:00:00+00:00",
+      "dernier_ok": "2026-12-18T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-18T13:00:00+00:00",
+      "dernier_ok": "2026-12-18T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
