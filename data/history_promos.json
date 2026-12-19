@@ -51,7 +51,7 @@
       },
       "16161671": {
         "nom": "LEGO Icons 11389 Project Hail Mary",
-        "prix": 101.72
+        "prix": 101.8
       },
       "5784527": {
         "nom": "LEGO Creator 31119 Grande Roue",
@@ -1113,19 +1113,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T11:00:00+00:00",
+      "dernier_ok": "2026-12-19T13:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T11:00:00+00:00",
+      "dernier_ok": "2026-12-19T13:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T11:00:00+00:00",
+      "dernier_ok": "2026-12-19T13:00:00+00:00",
       "libelle": "mode promos"
     }
   }
