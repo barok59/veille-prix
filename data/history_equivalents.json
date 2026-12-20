@@ -171,7 +171,7 @@
       },
       "5396277": {
         "nom": "SMEG SFP6301TVX (Inox)",
-        "prix": 692.32
+        "prix": 691.45
       },
       "3891488": {
         "nom": "Viva Home VVH33C4551 (Inox)",
@@ -324,6 +324,10 @@
       "5243807": {
         "nom": "Miele H 7464 BP IN (Inox)",
         "prix": 2799.0
+      },
+      "3542904": {
+        "nom": "Neff B57CR25N0 (Inox)",
+        "prix": 1053.64
       }
     },
     "Lave-vaisselle 60 cm": {
@@ -365,7 +369,7 @@
       },
       "11162961": {
         "nom": "Whirlpool W7FHS31S (Inox)",
-        "prix": 453.12
+        "prix": 454.22
       },
       "7136686": {
         "nom": "Brandt DSF14524W Vit",
@@ -589,7 +593,7 @@
       },
       "23562059": {
         "nom": "Whirlpool W7FHS51 (Blanc)",
-        "prix": 659.27
+        "prix": 635.36
       },
       "6918314": {
         "nom": "Electrolux ESM89300SX Vit",
@@ -831,7 +835,7 @@
       },
       "3784876": {
         "nom": "Falmec Lumen 800 90cm Murale (Inox)",
-        "prix": 685.9
+        "prix": 645.9
       },
       "2651498": {
         "nom": "Rangemaster Flat Hood 90cm (Noir)",
@@ -1187,7 +1191,7 @@
       },
       "15114721": {
         "nom": "Electrolux EIS82453 (Noir)",
-        "prix": 879.96
+        "prix": 954.98
       },
       "3430527": {
         "nom": "Airlux ATI83BK (Noir)",
@@ -1231,7 +1235,7 @@
       },
       "15597282": {
         "nom": "Bosch PXY83KHC1E (Noir)",
-        "prix": 615.11
+        "prix": 614.1
       },
       "16223127": {
         "nom": "Electrolux CIL83441 (Noir)",
@@ -1267,7 +1271,7 @@
       },
       "13115384": {
         "nom": "Bosch PVS831HB1E (Noir)",
-        "prix": 714.55
+        "prix": 714.0
       },
       "3892831": {
         "nom": "Novy 1754 Confort Induction (Noir)",
@@ -1391,7 +1395,7 @@
       },
       "4760132": {
         "nom": "Electrolux EIT814 (Noir)",
-        "prix": 994.73
+        "prix": 954.7
       },
       "4000743": {
         "nom": "Siemens EX875LVC1E (Noir)",
@@ -1475,7 +1479,7 @@
       },
       "4837152": {
         "nom": "Electrolux EIV83443BW (Blanc)",
-        "prix": 830.82
+        "prix": 850.8
       },
       "4236695": {
         "nom": "Bosch PXV875DC1E (Noir)",
@@ -1629,7 +1633,7 @@
       },
       "16707367": {
         "nom": "Haier HDPW5618CNPK (Argent)",
-        "prix": 917.72
+        "prix": 1009.49
       },
       "5887057": {
         "nom": "LG GLM71MCCSD (Noir)",
@@ -1777,43 +1781,43 @@
     "equiv:Four 60 cm pyrolyse": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-20T13:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
