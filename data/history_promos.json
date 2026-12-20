@@ -1106,6 +1106,10 @@
       "15853125": {
         "nom": "Continental Edison CEF1D294NFE (Blanc)",
         "prix": 399.99
+      },
+      "3705605": {
+        "nom": "Siemens EH375FBB1E (Noir)",
+        "prix": 364.0
       }
     }
   },
@@ -1113,19 +1117,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T21:00:00+00:00",
+      "dernier_ok": "2026-12-20T07:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T21:00:00+00:00",
+      "dernier_ok": "2026-12-20T07:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-19T21:00:00+00:00",
+      "dernier_ok": "2026-12-20T07:00:00+00:00",
       "libelle": "mode promos"
     }
   }
