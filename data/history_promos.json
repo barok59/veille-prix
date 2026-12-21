@@ -603,7 +603,7 @@
       },
       "14639322": {
         "nom": "LEGO Marvel Super Heroes 76324 Spider-Man contre Oscorp",
-        "prix": 90.99
+        "prix": 146.35
       },
       "5784559": {
         "nom": "LEGO Marvel Super Heroes 76178 Daily Bugle",
@@ -659,7 +659,11 @@
       },
       "5135341": {
         "nom": "LEGO City 60226 Mars Research Shuttle",
-        "prix": 94.46
+        "prix": 94.48
+      },
+      "5497134": {
+        "nom": "LEGO Harry Potter 75978 Diagon Alley",
+        "prix": 551.48
       }
     },
     "Top promo électroménager": {
@@ -1133,19 +1137,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-21T10:00:00+00:00",
+      "dernier_ok": "2026-12-21T11:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-21T10:00:00+00:00",
+      "dernier_ok": "2026-12-21T11:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-21T10:00:00+00:00",
+      "dernier_ok": "2026-12-21T11:00:00+00:00",
       "libelle": "mode promos"
     }
   }
