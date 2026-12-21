@@ -319,7 +319,7 @@
       },
       "15795182": {
         "nom": "LEGO Icons 10356 Star Trek: U.S.S. Enterprise NCC-1701-D",
-        "prix": 379.99
+        "prix": 322.11
       },
       "7016297": {
         "nom": "LEGO Spider-Man 76230 Figurine de Venom",
@@ -563,7 +563,7 @@
       },
       "13389783": {
         "nom": "LEGO Ninjago 71818 Tournament Battle Arena",
-        "prix": 69.9
+        "prix": 72.16
       },
       "7280594": {
         "nom": "LEGO City 60388 Camion de tournoi de jeux",
@@ -648,6 +648,18 @@
       "15417023": {
         "nom": "LEGO 41843 Décoration de sapin de Noël familial",
         "prix": 299.99
+      },
+      "6239475": {
+        "nom": "LEGO Ninjago 71770 Le jet dragon d'or de Zane",
+        "prix": 99.74
+      },
+      "15417037": {
+        "nom": "LEGO Icons 10361 Holiday Express Train",
+        "prix": 119.99
+      },
+      "5135341": {
+        "nom": "LEGO City 60226 Mars Research Shuttle",
+        "prix": 94.46
       }
     },
     "Top promo électroménager": {
@@ -1110,6 +1122,10 @@
       "3705605": {
         "nom": "Siemens EH375FBB1E (Noir)",
         "prix": 364.0
+      },
+      "16475970": {
+        "nom": "Bomann KS7251W (Blanc)",
+        "prix": 259.0
       }
     }
   },
@@ -1117,19 +1133,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T21:00:00+00:00",
+      "dernier_ok": "2026-12-21T08:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T21:00:00+00:00",
+      "dernier_ok": "2026-12-21T08:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T21:00:00+00:00",
+      "dernier_ok": "2026-12-21T08:00:00+00:00",
       "libelle": "mode promos"
     }
   }
