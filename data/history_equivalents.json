@@ -1779,45 +1779,45 @@
   },
   "_sante": {
     "equiv:Four 60 cm pyrolyse": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
-      "echecs": 2,
-      "alerte": false,
+      "echecs": 3,
+      "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
     },
     "mode:equivalents": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-21T13:00:00+00:00",
+      "dernier_ok": "2026-12-21T19:00:00+00:00",
       "libelle": "mode equivalents"
     }
   }
