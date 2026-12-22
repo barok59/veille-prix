@@ -663,7 +663,7 @@
       },
       "5497134": {
         "nom": "LEGO Harry Potter 75978 Diagon Alley",
-        "prix": 551.48
+        "prix": 629.0
       }
     },
     "Top promo électroménager": {
@@ -1145,19 +1145,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T17:00:00+00:00",
+      "dernier_ok": "2026-12-22T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T17:00:00+00:00",
+      "dernier_ok": "2026-12-22T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T17:00:00+00:00",
+      "dernier_ok": "2026-12-22T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
