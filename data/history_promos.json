@@ -323,7 +323,7 @@
       },
       "7016297": {
         "nom": "LEGO Spider-Man 76230 Figurine de Venom",
-        "prix": 97.06
+        "prix": 82.08
       },
       "5254737": {
         "nom": "LEGO City 60244 Transport d'hélicoptère de police",
@@ -1134,6 +1134,10 @@
       "5964177": {
         "nom": "Klarstein Illuminosa 5 (Noir)",
         "prix": 268.78
+      },
+      "16710443": {
+        "nom": "Medion MD 100091 (Black)",
+        "prix": 94.99
       }
     }
   },
@@ -1141,19 +1145,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T15:00:00+00:00",
+      "dernier_ok": "2026-12-22T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T15:00:00+00:00",
+      "dernier_ok": "2026-12-22T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T15:00:00+00:00",
+      "dernier_ok": "2026-12-22T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
