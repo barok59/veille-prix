@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T12:00:00+00:00",
+      "dernier_ok": "2026-12-22T13:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-22T12:00:00+00:00",
+      "dernier_ok": "2026-12-22T13:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -91,5 +91,6 @@
   "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-brandt-dfc6519b-6-couverts-noir-3489993?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mini-lave-vaisselle-brandt-dfc6519b-6-couverts-noir-3489993": "Mini lave vaisselle Brandt DFC6519B - 6 couverts, noir",
   "https://www.dealabs.com/bons-plans/refrigerateur-chiq-jr311wsdk-310l-no-frost-classe-d-3490444?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-chiq-jr311wsdk-310l-no-frost-classe-d-3490444": "[Précommande] Réfrigérateur CHiQ JR311WSDK 310L - No Frost, Classe D",
   "https://www.dealabs.com/bons-plans/ciarra-one-plaque-a-induction-3490760?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ciarra-one-plaque-a-induction-3490760": "CIARRA ONE :, Plaque à induction",
-  "https://www.dealabs.com/bons-plans/pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262": "Pichet en verre avec couvercle Luminarc Arcoroc Quadro Réfrigérateur - 1,7l"
+  "https://www.dealabs.com/bons-plans/pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262": "Pichet en verre avec couvercle Luminarc Arcoroc Quadro Réfrigérateur - 1,7l",
+  "https://www.dealabs.com/bons-plans/pichet-de-refrigerateur-luminarc-arcoroc-quadro-17l-couvercle-en-plastique-blanc-selection-de-magasins-3491342?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pichet-de-refrigerateur-luminarc-arcoroc-quadro-17l-couvercle-en-plastique-blanc-selection-de-magasins-3491342": "Pichet de Réfrigérateur Luminarc Arcoroc Quadro - 1,7L, couvercle en plastique blanc (Sélection de magasins)"
 }
