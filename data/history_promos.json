@@ -725,7 +725,7 @@
       },
       "16500531": {
         "nom": "Bosch SMV6ECX23E",
-        "prix": 579.0
+        "prix": 675.4
       },
       "15203710": {
         "nom": "Bosch PNP6B6K40 (Noir)",
@@ -1145,19 +1145,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-23T14:00:00+00:00",
+      "dernier_ok": "2026-12-23T20:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-23T14:00:00+00:00",
+      "dernier_ok": "2026-12-23T20:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-23T14:00:00+00:00",
+      "dernier_ok": "2026-12-23T20:00:00+00:00",
       "libelle": "mode promos"
     }
   }
