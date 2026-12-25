@@ -721,7 +721,7 @@
       },
       "3186216": {
         "nom": "Siemens ET645HN17E (Inox)",
-        "prix": 188.92
+        "prix": 215.35
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
@@ -833,7 +833,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 223.66
+        "prix": 190.81
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -1149,19 +1149,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-25T01:00:00+00:00",
+      "dernier_ok": "2026-12-25T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-25T01:00:00+00:00",
+      "dernier_ok": "2026-12-25T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-25T01:00:00+00:00",
+      "dernier_ok": "2026-12-25T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
