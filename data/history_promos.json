@@ -664,6 +664,10 @@
       "5497134": {
         "nom": "LEGO Harry Potter 75978 Diagon Alley",
         "prix": 629.0
+      },
+      "4996241": {
+        "nom": "LEGO Duplo 10903 Caserne de pompiers",
+        "prix": 197.94
       }
     },
     "Top promo électroménager": {
@@ -1145,19 +1149,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-24T20:00:00+00:00",
+      "dernier_ok": "2026-12-25T01:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-24T20:00:00+00:00",
+      "dernier_ok": "2026-12-25T01:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-24T20:00:00+00:00",
+      "dernier_ok": "2026-12-25T01:00:00+00:00",
       "libelle": "mode promos"
     }
   }
