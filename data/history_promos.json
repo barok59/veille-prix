@@ -841,7 +841,7 @@
       },
       "16157748": {
         "nom": "Bomann VSE7811 (Blanc)",
-        "prix": 339.0
+        "prix": 359.0
       },
       "16118912": {
         "nom": "Electrolux LGM62821OB",
@@ -1149,19 +1149,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-26T01:00:00+00:00",
+      "dernier_ok": "2026-12-26T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-26T01:00:00+00:00",
+      "dernier_ok": "2026-12-26T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-26T01:00:00+00:00",
+      "dernier_ok": "2026-12-26T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
