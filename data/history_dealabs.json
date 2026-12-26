@@ -31,13 +31,13 @@
     "dealabs:flux": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-26T01:00:00+00:00",
+      "dernier_ok": "2026-12-26T07:00:00+00:00",
       "libelle": "Flux Dealabs (rss/tous)"
     },
     "mode:dealabs": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-26T01:00:00+00:00",
+      "dernier_ok": "2026-12-26T07:00:00+00:00",
       "libelle": "mode dealabs"
     }
   },
@@ -93,5 +93,6 @@
   "https://www.dealabs.com/bons-plans/ciarra-one-plaque-a-induction-3490760?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ciarra-one-plaque-a-induction-3490760": "CIARRA ONE :, Plaque à induction",
   "https://www.dealabs.com/bons-plans/pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pichet-en-verre-avec-couvercle-luminarc-arcoroc-quadro-refrigerateur-17l-3491262": "Pichet en verre avec couvercle Luminarc Arcoroc Quadro Réfrigérateur - 1,7l",
   "https://www.dealabs.com/bons-plans/pichet-de-refrigerateur-luminarc-arcoroc-quadro-17l-couvercle-en-plastique-blanc-selection-de-magasins-3491342?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pichet-de-refrigerateur-luminarc-arcoroc-quadro-17l-couvercle-en-plastique-blanc-selection-de-magasins-3491342": "Pichet de Réfrigérateur Luminarc Arcoroc Quadro - 1,7L, couvercle en plastique blanc (Sélection de magasins)",
-  "https://www.dealabs.com/bons-plans/refrigerateur-combine-hisense-rb372n4ccd-porte-reversible-acier-3492702?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-combine-hisense-rb372n4ccd-porte-reversible-acier-3492702": "Réfrigérateur Combiné Hisense RB372N4CCD - Porte réversible, acier"
+  "https://www.dealabs.com/bons-plans/refrigerateur-combine-hisense-rb372n4ccd-porte-reversible-acier-3492702?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=refrigerateur-combine-hisense-rb372n4ccd-porte-reversible-acier-3492702": "Réfrigérateur Combiné Hisense RB372N4CCD - Porte réversible, acier",
+  "https://www.dealabs.com/bons-plans/four-encastrable-electrolux-eof4p46h-72-l-pyrolyse-chaleur-tournante-45-recettes-3493128?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=four-encastrable-electrolux-eof4p46h-72-l-pyrolyse-chaleur-tournante-45-recettes-3493128": "Four encastrable Electrolux EOF4P46H – 72 L, pyrolyse, chaleur tournante, 45 recettes (Vendeur Tiers)"
 }
