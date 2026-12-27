@@ -571,7 +571,7 @@
       },
       "13082374": {
         "nom": "LEGO Ideas 21346 Arbre généalogique",
-        "prix": 143.99
+        "prix": 121.7
       },
       "14639309": {
         "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
@@ -671,7 +671,7 @@
       },
       "6654325": {
         "nom": "LEGO Minecraft 21189 Le donjon de squelettes",
-        "prix": 78.5
+        "prix": 79.09
       }
     },
     "Top promo électroménager": {
@@ -725,7 +725,7 @@
       },
       "3186216": {
         "nom": "Siemens ET645HN17E (Inox)",
-        "prix": 215.56
+        "prix": 216.17
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
@@ -1153,19 +1153,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T00:00:00+00:00",
+      "dernier_ok": "2026-12-27T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T00:00:00+00:00",
+      "dernier_ok": "2026-12-27T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T00:00:00+00:00",
+      "dernier_ok": "2026-12-27T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
