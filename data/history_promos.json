@@ -672,6 +672,10 @@
       "6654325": {
         "nom": "LEGO Minecraft 21189 Le donjon de squelettes",
         "prix": 79.09
+      },
+      "13389864": {
+        "nom": "LEGO Minecraft 21264 Le Dragon Ender contre Le Vaisseau Ender",
+        "prix": 122.7
       }
     },
     "Top promo électroménager": {
@@ -725,7 +729,7 @@
       },
       "3186216": {
         "nom": "Siemens ET645HN17E (Inox)",
-        "prix": 216.17
+        "prix": 216.58
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
@@ -837,7 +841,7 @@
       },
       "3238285": {
         "nom": "Electrolux EHF6232IOK (Noir)",
-        "prix": 190.81
+        "prix": 191.54
       },
       "15646309": {
         "nom": "Candy Rapido CF 6B4F0W (Blanc)",
@@ -1153,19 +1157,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T14:00:00+00:00",
+      "dernier_ok": "2026-12-27T19:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T14:00:00+00:00",
+      "dernier_ok": "2026-12-27T19:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-27T14:00:00+00:00",
+      "dernier_ok": "2026-12-27T19:00:00+00:00",
       "libelle": "mode promos"
     }
   }
