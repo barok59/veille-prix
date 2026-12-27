@@ -12,7 +12,7 @@
     "mode:recap": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-20T08:00:00+00:00",
+      "dernier_ok": "2026-12-27T08:00:00+00:00",
       "libelle": "mode recap"
     }
   }
