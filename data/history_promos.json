@@ -729,7 +729,7 @@
       },
       "3186216": {
         "nom": "Siemens ET645HN17E (Inox)",
-        "prix": 216.58
+        "prix": 216.78
       },
       "14661634": {
         "nom": "Severin D K 1033 (KP1033)",
@@ -1157,19 +1157,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-28T00:00:00+00:00",
+      "dernier_ok": "2026-12-28T17:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-28T00:00:00+00:00",
+      "dernier_ok": "2026-12-28T17:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-28T00:00:00+00:00",
+      "dernier_ok": "2026-12-28T17:00:00+00:00",
       "libelle": "mode promos"
     }
   }
