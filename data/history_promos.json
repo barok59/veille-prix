@@ -519,7 +519,7 @@
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 553.99
+        "prix": 563.18
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -1162,6 +1162,10 @@
       "16061867": {
         "nom": "Sweiss WEISS9 (Noir)",
         "prix": 189.99
+      },
+      "10359801": {
+        "nom": "Beko DVN06430W (Blanc)",
+        "prix": 299.99
       }
     }
   },
@@ -1169,19 +1173,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T15:00:00+00:00",
+      "dernier_ok": "2026-12-29T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T15:00:00+00:00",
+      "dernier_ok": "2026-12-29T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T15:00:00+00:00",
+      "dernier_ok": "2026-12-29T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
