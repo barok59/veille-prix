@@ -13,6 +13,10 @@ categories:
   - nom: Plaque induction
     mots_cles: ["plaque induction", "plaque à induction", "plaque a induction", "table induction"]
     exclure: ["portable", "posable", "mobile", "1 feu", "2 feux", "protège", "protege", "protection", "casserole", "poêle", "poele", "adaptateur"]
+  - nom: Frigo Smeg
+    url: "https://ledenicheur.fr/c/refrigerateurs?117616=117619%7C117617&brand=2268"
+    prix_max: 2000
+    sens: droite
 recherches:
   - nom: Four 60 cm pyrolyse
     url: "https://ledenicheur.fr/c/fours-encastres?1261=2377&559=120602&sort=price"
@@ -32,6 +36,10 @@ recherches:
   - nom: Frigo 1 porte 60 cm sans congelateur
     url: "https://ledenicheur.fr/c/refrigerateurs?1304=2405&3666=3468&r_1265=141.8-1243&r_1426=1433-1931&r_1428=0-619&r_lowestPrice=501-1262.8&sort=price"
     prix_max: 850
+  - nom: Top promo Smeg frigos
+    url: "https://ledenicheur.fr/actu/top-promo?category=532"
+    pourcent_reduc: 10
+    sens: droite
 promos:
   - nom: Lego
     url: "https://ledenicheur.fr/actu/top-promo?brand=2624"
@@ -39,6 +47,9 @@ promos:
   - nom: Top promo électroménager
     url: "https://ledenicheur.fr/actu/top-promo?category=523%7C530%7C580"
     pourcent_reduc: 20
+  - nom: Frigo Smeg
+    mots_cles: ["smeg frigo", "smeg réfrigérateur", "smeg refrigerateur", "FAB28R", "FAB32R"]
+    exclure: ["FAB28L", "FAB32L", "mini frigo"]
 paniers:
   - nom: Ubaldi
     seuil: 1000
