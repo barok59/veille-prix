@@ -4,6 +4,8 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 from playwright.sync_api import sync_playwright
 
+from filtres import annoter, garder
+
 TAILLE_PAGE = 44
 ZW = {ord(c): None for c in "\u200b\u200c\u200d\u2060\u2063\ufeff"}
 RE_PRIX = re.compile(r"^(\d[\d\s\u202f\u00a0]*,\d{2})\s*€$")
@@ -109,7 +111,10 @@ def lire_recherches(recherches):
         for r in recherches:
             try:
                 res = _lire_recherche(page, r)
-                print(f"[equiv] {r['nom']} : {len(res)} produits lus au total")
+                lus = len(res)
+                res = {pid: dict(v, nom=annoter(v["nom"], r))
+                       for pid, v in res.items() if garder(v["nom"], r)}
+                print(f"[equiv] {r['nom']} : {lus} produits lus au total, {len(res)} après filtre")
                 resultats[r["nom"]] = res
             except Exception as e:
                 print(f"[equiv] {r['nom']} -> ERREUR {str(e)[:100]}")
