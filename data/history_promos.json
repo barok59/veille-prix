@@ -519,7 +519,7 @@
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 563.18
+        "prix": 565.19
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -571,7 +571,7 @@
       },
       "13082374": {
         "nom": "LEGO Ideas 21346 Arbre généalogique",
-        "prix": 121.7
+        "prix": 121.74
       },
       "14639309": {
         "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
@@ -1173,19 +1173,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T22:00:00+00:00",
+      "dernier_ok": "2026-12-30T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T22:00:00+00:00",
+      "dernier_ok": "2026-12-30T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-29T22:00:00+00:00",
+      "dernier_ok": "2026-12-30T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
