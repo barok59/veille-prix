@@ -1793,37 +1793,37 @@
   },
   "_sante": {
     "equiv:Four 60 cm pyrolyse": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Four 60 cm pyrolyse »"
     },
     "equiv:Lave-vaisselle 60 cm": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Lave-vaisselle 60 cm »"
     },
     "equiv:Hotte murale": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Hotte murale »"
     },
     "equiv:Four vapeur 60 cm": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Four vapeur 60 cm »"
     },
     "equiv:Plaque induction 80 cm flex": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Plaque induction 80 cm flex »"
     },
     "equiv:Frigo 1 porte 60 cm sans congelateur": {
-      "echecs": 21,
+      "echecs": 22,
       "alerte": true,
       "dernier_ok": "2026-12-20T19:00:00+00:00",
       "libelle": "Recherche « Frigo 1 porte 60 cm sans congelateur »"
