@@ -519,7 +519,7 @@
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 565.49
+        "prix": 610.26
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -571,7 +571,7 @@
       },
       "13082374": {
         "nom": "LEGO Ideas 21346 Arbre généalogique",
-        "prix": 121.74
+        "prix": 123.18
       },
       "14639309": {
         "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
@@ -1174,6 +1174,14 @@
       "15406848": {
         "nom": "Bosch PBP6B5K80 (Stainless Steel)",
         "prix": 139.0
+      },
+      "16148453": {
+        "nom": "Continental Edison CELV1544IBP (Noir)",
+        "prix": 299.99
+      },
+      "5881217": {
+        "nom": "Whirlpool WB B3760/BF (Noir)",
+        "prix": 279.99
       }
     }
   },
@@ -1181,19 +1189,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-31T15:00:00+00:00",
+      "dernier_ok": "2026-12-31T22:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-31T15:00:00+00:00",
+      "dernier_ok": "2026-12-31T22:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-31T15:00:00+00:00",
+      "dernier_ok": "2026-12-31T22:00:00+00:00",
       "libelle": "mode promos"
     }
   }
