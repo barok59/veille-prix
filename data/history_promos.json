@@ -515,11 +515,11 @@
       },
       "4996502": {
         "nom": "LEGO City 60223 Transport de moissonneuse",
-        "prix": 92.63
+        "prix": 100.91
       },
       "16004728": {
         "nom": "LEGO Pokemon 72153 Venusaur, Charizard and Blastoise",
-        "prix": 565.19
+        "prix": 565.49
       },
       "4834944": {
         "nom": "LEGO Harry Potter 75956 Match de Quidditch",
@@ -684,6 +684,10 @@
       "13309882": {
         "nom": "LEGO Friends 42630 Parc aquatique de Heartlake City",
         "prix": 177.2
+      },
+      "5784537": {
+        "nom": "LEGO Minecraft 21173 La tour céleste",
+        "prix": 82.46
       }
     },
     "Top promo électroménager": {
@@ -1166,6 +1170,10 @@
       "10359801": {
         "nom": "Beko DVN06430W (Blanc)",
         "prix": 299.99
+      },
+      "15406848": {
+        "nom": "Bosch PBP6B5K80 (Stainless Steel)",
+        "prix": 139.0
       }
     }
   },
@@ -1173,19 +1181,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-30T21:00:00+00:00",
+      "dernier_ok": "2026-12-31T15:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-30T21:00:00+00:00",
+      "dernier_ok": "2026-12-31T15:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2026-12-30T21:00:00+00:00",
+      "dernier_ok": "2026-12-31T15:00:00+00:00",
       "libelle": "mode promos"
     }
   }
