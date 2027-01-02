@@ -571,7 +571,7 @@
       },
       "13082374": {
         "nom": "LEGO Ideas 21346 Arbre généalogique",
-        "prix": 123.18
+        "prix": 130.58
       },
       "14639309": {
         "nom": "LEGO Marvel 76325 Avengers : L’Ère d’Ultron Quinjet",
@@ -1189,19 +1189,19 @@
     "promos:Lego": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2027-01-01T22:00:00+00:00",
+      "dernier_ok": "2027-01-02T14:00:00+00:00",
       "libelle": "Promos « Lego »"
     },
     "promos:Top promo électroménager": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2027-01-01T22:00:00+00:00",
+      "dernier_ok": "2027-01-02T14:00:00+00:00",
       "libelle": "Promos « Top promo électroménager »"
     },
     "mode:promos": {
       "echecs": 0,
       "alerte": false,
-      "dernier_ok": "2027-01-01T22:00:00+00:00",
+      "dernier_ok": "2027-01-02T14:00:00+00:00",
       "libelle": "mode promos"
     }
   }
